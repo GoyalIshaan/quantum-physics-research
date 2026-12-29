@@ -1,0 +1,6 @@
+name = "lean_gt"
+version = "0.1.0"
+defaultTargets = ["GT"]
+
+[[lean_lib]]
+name = "GT"

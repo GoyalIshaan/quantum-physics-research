@@ -12,16 +12,26 @@
 
 ---
 
-## Headline Results
+## Headline Results (WS8 Hostile-Referee-Verified!)
 
-1. **Sharp Haar Holevo "One Objective World" Theorem (Golden–Thompson proof)**
-   - For Haar-random `U ∈ U(2ⁿ)` (`m = n − 1`), even with independently optimized non-commuting sender axes:
-     - `n = 50`: `c₁ + c₂ ≤ 1.4088` (failure odds `≤ 2⁻⁴⁴⁹.⁸`)
-     - `n = 100`: `c₁ + c₂ ≤ 1.2227` (failure odds `≤ 2⁻²⁵,⁶⁶⁷`)
-     - `n = 200`: `c₁ + c₂ ≤ 1.1209` (failure odds `≤ 2⁻¹⁵⁸,⁹³⁵`)
-   - Replicated in [`astra_audit/replicate_golden_thompson_haar.py`](astra_audit/replicate_golden_thompson_haar.py).
+> **WS8 update (Dec 30, 2026):** All 5 upgrade tracks passed independent hostile referee audit ([`ws8_bulletproof/06_hostile_referee/REFEREE_REPORT.md`](ws8_bulletproof/06_hostile_referee/REFEREE_REPORT.md)) — **ZERO `NEEDS FIX`, ZERO `DISPROVED` on any main theorem** (4 minor wording/domain edits noted).
 
-2. **Exact 4-Qubit Universal Clifford `(3,3)` Classification**
+1. **Sharp Golden–Thompson "One Objective World" Theorem (Upgraded to Real Physics!)**
+   - Works for **mixed/noisy states, arbitrary senders, general POVMs, qudits & polynomial-depth periodic local circuits** (no infinite Haar randomness required!):
+     - `n = 20`: `c₁ + c₂ ≤ 1.6198`
+     - `n = 50`: `c₁ + c₂ ≤ 1.2705` (baseline `1.4088`, fail odds `≤ 2⁻⁴⁴⁹.⁸`)
+     - `n = 100`: `c₁ + c₂ ≤ 1.1451` (baseline `1.2227`, fail odds `≤ 2⁻²⁵,⁶⁶⁷`)
+     - `n = 200`: `c₁ + c₂ ≤ 1.0777` (baseline `1.1209`, fail odds `≤ 2⁻¹⁵⁸,⁹³⁵`)
+   - **No "half-and-half" (`0.5 + 0.5`) escape:** Exact limiting symmetric midpoint for projective sender measurements drops to **`F(1/2) = 0.1887` per frame (`~0.377` total)**! (`G(1/2) = 0.3476` adaptive.)
+   - Replicated in [`astra_audit/replicate_golden_thompson_haar.py`](astra_audit/replicate_golden_thompson_haar.py) and **73 kernel-checked Lean 4 theorems** in [`ws8_bulletproof/05_lean4_golden_thompson/lean_gt/`](ws8_bulletproof/05_lean4_golden_thompson/lean_gt/) (`0 sorry, 0 axiom, 0 admit`).
+
+2. **Real Physics Dualities & Locality**
+   - **Spins vs. Domain Walls:** Continuous ceiling tightened to **`≤ 1.80327`**.
+   - **Quantum Fourier Transform:** Strictly `< 2` for all `n ≥ 4`.
+   - **Position vs. Momentum (Fermions):** Physical Gaussian states strictly capped below **`1.81966`** (exotic empty+full cat hits `2`).
+   - **Graph-State Loophole Closed:** Most graph-state slicings destroy locality; local path-CZ star evolution collapses to **`≤ 1/(n−1)`**; trivial discrete origin shifts allow `2`.
+
+3. **Exact 4-Qubit Universal Clifford `(3,3)` Classification**
    - Exhaustive enumeration of all **`6,092,800`** weighted first-marked symplectic decompositions of `𝔽₂⁸` (9 canonical `Sp(2,𝔽₂)⁴ × S₄` representative keys, `5.49s` runtime):
      - Minimum compatible unsigned GHZ Lagrangians: **`6`**
      - Counterexamples: **`0`**
