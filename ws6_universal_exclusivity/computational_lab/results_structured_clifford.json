@@ -1,0 +1,4127 @@
+[
+  {
+    "family": "anchored_dw",
+    "n": 4,
+    "m": 3,
+    "max_sum": 6,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 6,
+    "pareto_pairs": [
+      [
+        3,
+        3
+      ]
+    ],
+    "pauli_time_s": 0.0007,
+    "invariants": {
+      "avg_w_P0": 1.6666666666666667,
+      "avg_w_Zj": 3.0,
+      "avg_w_Xj": 1.6666666666666667,
+      "avg_w_A0Bj": 2.962962962962963,
+      "w2_frac": 0.2962962962962963,
+      "w2_sender_site_frac": 0.18518518518518517,
+      "w2_sym_sender_site_frac": 0.2222222222222222,
+      "comm_frac": 0.4897119341563786,
+      "best_pair_comm": 0.5308641975308642,
+      "normalized_avg_w_A0Bj": 0.7407407407407407
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "Y"
+        ],
+        [
+          3,
+          "Y"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "anchored_dw",
+    "n": 5,
+    "m": 4,
+    "max_sum": 7,
+    "max_sum_over_m": 1.75,
+    "dw_baseline": 7,
+    "pareto_pairs": [
+      [
+        4,
+        3
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "pauli_time_s": 0.0014,
+    "invariants": {
+      "avg_w_P0": 1.6666666666666667,
+      "avg_w_Zj": 3.5,
+      "avg_w_Xj": 1.75,
+      "avg_w_A0Bj": 3.388888888888889,
+      "w2_frac": 0.2222222222222222,
+      "w2_sender_site_frac": 0.1388888888888889,
+      "w2_sym_sender_site_frac": 0.16666666666666666,
+      "comm_frac": 0.4845679012345679,
+      "best_pair_comm": 0.5833333333333334,
+      "normalized_avg_w_A0Bj": 0.6777777777777778
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "Y"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Y"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "Y"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "anchored_dw",
+    "n": 6,
+    "m": 5,
+    "max_sum": 8,
+    "max_sum_over_m": 1.6,
+    "dw_baseline": 8,
+    "pareto_pairs": [
+      [
+        5,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "pauli_time_s": 0.0038,
+    "invariants": {
+      "avg_w_P0": 1.6666666666666667,
+      "avg_w_Zj": 4.0,
+      "avg_w_Xj": 1.8,
+      "avg_w_A0Bj": 3.7777777777777777,
+      "w2_frac": 0.17777777777777778,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.13333333333333333,
+      "comm_frac": 0.4804938271604938,
+      "best_pair_comm": 0.6177777777777778,
+      "normalized_avg_w_A0Bj": 0.6296296296296297
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "Y"
+        ],
+        [
+          5,
+          "Y"
+        ]
+      ],
+      "S2": [
+        [
+          2,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "anchored_dw",
+    "n": 7,
+    "m": 6,
+    "max_sum": 10,
+    "max_sum_over_m": 1.6666666666666667,
+    "dw_baseline": 10,
+    "pareto_pairs": [
+      [
+        6,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        4,
+        6
+      ]
+    ],
+    "pauli_time_s": 0.012,
+    "invariants": {
+      "avg_w_P0": 1.6666666666666667,
+      "avg_w_Zj": 4.5,
+      "avg_w_Xj": 1.8333333333333333,
+      "avg_w_A0Bj": 4.148148148148148,
+      "w2_frac": 0.14814814814814814,
+      "w2_sender_site_frac": 0.09259259259259259,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.4773662551440329,
+      "best_pair_comm": 0.6419753086419753,
+      "normalized_avg_w_A0Bj": 0.5925925925925926
+    },
+    "witness_sample": {
+      "A": "Z",
+      "A_prime": "Z",
+      "S1": [
+        [
+          1,
+          "Y"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "X"
+        ],
+        [
+          6,
+          "X"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Y"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          6,
+          "X"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "anchored_dw",
+    "n": 8,
+    "m": 7,
+    "max_sum": 11,
+    "max_sum_over_m": 1.5714285714285714,
+    "dw_baseline": 11,
+    "pareto_pairs": [
+      [
+        7,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        4,
+        7
+      ]
+    ],
+    "pauli_time_s": 0.0301,
+    "invariants": {
+      "avg_w_P0": 1.6666666666666667,
+      "avg_w_Zj": 5.0,
+      "avg_w_Xj": 1.8571428571428572,
+      "avg_w_A0Bj": 4.507936507936508,
+      "w2_frac": 0.12698412698412698,
+      "w2_sender_site_frac": 0.07936507936507936,
+      "w2_sym_sender_site_frac": 0.09523809523809523,
+      "comm_frac": 0.47493071302595113,
+      "best_pair_comm": 0.6598639455782312,
+      "normalized_avg_w_A0Bj": 0.5634920634920635
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "X"
+        ],
+        [
+          6,
+          "Y"
+        ],
+        [
+          7,
+          "Y"
+        ]
+      ],
+      "S2": [
+        [
+          2,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          6,
+          "X"
+        ],
+        [
+          7,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "ring_cnot_inv",
+    "n": 4,
+    "m": 3,
+    "max_sum": 6,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 6,
+    "pareto_pairs": [
+      [
+        3,
+        3
+      ]
+    ],
+    "pauli_time_s": 0.0007,
+    "invariants": {
+      "avg_w_P0": 3.0,
+      "avg_w_Zj": 2.3333333333333335,
+      "avg_w_Xj": 3.0,
+      "avg_w_A0Bj": 3.037037037037037,
+      "w2_frac": 0.25925925925925924,
+      "w2_sender_site_frac": 0.2222222222222222,
+      "w2_sym_sender_site_frac": 0.2222222222222222,
+      "comm_frac": 0.4842249657064472,
+      "best_pair_comm": 0.5555555555555556,
+      "normalized_avg_w_A0Bj": 0.7592592592592593
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "Y"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "Y"
+        ],
+        [
+          3,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "ring_cnot_inv",
+    "n": 5,
+    "m": 4,
+    "max_sum": 8,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 7,
+    "pareto_pairs": [
+      [
+        4,
+        4
+      ]
+    ],
+    "pauli_time_s": 0.0013,
+    "invariants": {
+      "avg_w_P0": 3.6666666666666665,
+      "avg_w_Zj": 2.25,
+      "avg_w_Xj": 3.5,
+      "avg_w_A0Bj": 3.6666666666666665,
+      "w2_frac": 0.19444444444444445,
+      "w2_sender_site_frac": 0.16666666666666666,
+      "w2_sym_sender_site_frac": 0.16666666666666666,
+      "comm_frac": 0.47685185185185186,
+      "best_pair_comm": 0.5416666666666666,
+      "normalized_avg_w_A0Bj": 0.7333333333333333
+    },
+    "witness_sample": {
+      "A": "Y",
+      "A_prime": "Y",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "Y"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Z"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Y"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "ring_cnot_inv",
+    "n": 6,
+    "m": 5,
+    "max_sum": 9,
+    "max_sum_over_m": 1.8,
+    "dw_baseline": 8,
+    "pareto_pairs": [
+      [
+        5,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "pauli_time_s": 0.0031,
+    "invariants": {
+      "avg_w_P0": 4.333333333333333,
+      "avg_w_Zj": 2.2,
+      "avg_w_Xj": 4.0,
+      "avg_w_A0Bj": 4.266666666666667,
+      "w2_frac": 0.15555555555555556,
+      "w2_sender_site_frac": 0.13333333333333333,
+      "w2_sym_sender_site_frac": 0.13333333333333333,
+      "comm_frac": 0.4706172839506173,
+      "best_pair_comm": 0.5377777777777778,
+      "normalized_avg_w_A0Bj": 0.7111111111111111
+    },
+    "witness_sample": {
+      "A": "Y",
+      "A_prime": "Y",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "Y"
+        ],
+        [
+          4,
+          "Z"
+        ],
+        [
+          5,
+          "Z"
+        ]
+      ],
+      "S2": [
+        [
+          2,
+          "Y"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "ring_cnot_inv",
+    "n": 7,
+    "m": 6,
+    "max_sum": 10,
+    "max_sum_over_m": 1.6666666666666667,
+    "dw_baseline": 10,
+    "pareto_pairs": [
+      [
+        6,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        4,
+        6
+      ]
+    ],
+    "pauli_time_s": 0.017,
+    "invariants": {
+      "avg_w_P0": 5.0,
+      "avg_w_Zj": 2.1666666666666665,
+      "avg_w_Xj": 4.5,
+      "avg_w_A0Bj": 4.851851851851852,
+      "w2_frac": 0.12962962962962962,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.4657064471879287,
+      "best_pair_comm": 0.5493827160493827,
+      "normalized_avg_w_A0Bj": 0.6931216931216931
+    },
+    "witness_sample": {
+      "A": "Y",
+      "A_prime": "Y",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "Y"
+        ],
+        [
+          5,
+          "Z"
+        ],
+        [
+          6,
+          "Z"
+        ]
+      ],
+      "S2": [
+        [
+          3,
+          "Y"
+        ],
+        [
+          4,
+          "Z"
+        ],
+        [
+          5,
+          "X"
+        ],
+        [
+          6,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "ring_cnot_inv",
+    "n": 8,
+    "m": 7,
+    "max_sum": 11,
+    "max_sum_over_m": 1.5714285714285714,
+    "dw_baseline": 11,
+    "pareto_pairs": [
+      [
+        7,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        4,
+        7
+      ]
+    ],
+    "pauli_time_s": 0.033,
+    "invariants": {
+      "avg_w_P0": 5.666666666666667,
+      "avg_w_Zj": 2.142857142857143,
+      "avg_w_Xj": 5.0,
+      "avg_w_A0Bj": 5.428571428571429,
+      "w2_frac": 0.1111111111111111,
+      "w2_sender_site_frac": 0.09523809523809523,
+      "w2_sym_sender_site_frac": 0.09523809523809523,
+      "comm_frac": 0.4618291761148904,
+      "best_pair_comm": 0.562358276643991,
+      "normalized_avg_w_A0Bj": 0.6785714285714286
+    },
+    "witness_sample": {
+      "A": "Y",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "Y"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Z"
+        ],
+        [
+          5,
+          "Z"
+        ],
+        [
+          6,
+          "Y"
+        ],
+        [
+          7,
+          "X"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          5,
+          "Z"
+        ],
+        [
+          6,
+          "Y"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "star_cnot",
+    "n": 4,
+    "m": 3,
+    "max_sum": 6,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 6,
+    "pareto_pairs": [
+      [
+        3,
+        3
+      ]
+    ],
+    "pauli_time_s": 0.0007,
+    "invariants": {
+      "avg_w_P0": 3.0,
+      "avg_w_Zj": 2.0,
+      "avg_w_Xj": 1.0,
+      "avg_w_A0Bj": 2.888888888888889,
+      "w2_frac": 0.3333333333333333,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.5720164609053497,
+      "best_pair_comm": 0.7777777777777778,
+      "normalized_avg_w_A0Bj": 0.7222222222222222
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "Y"
+        ],
+        [
+          2,
+          "Y"
+        ],
+        [
+          3,
+          "Y"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Y"
+        ],
+        [
+          2,
+          "Y"
+        ],
+        [
+          3,
+          "Y"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "star_cnot",
+    "n": 5,
+    "m": 4,
+    "max_sum": 8,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 7,
+    "pareto_pairs": [
+      [
+        4,
+        4
+      ]
+    ],
+    "pauli_time_s": 0.0011,
+    "invariants": {
+      "avg_w_P0": 3.6666666666666665,
+      "avg_w_Zj": 2.0,
+      "avg_w_Xj": 1.0,
+      "avg_w_A0Bj": 3.5555555555555554,
+      "w2_frac": 0.3333333333333333,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.5864197530864198,
+      "best_pair_comm": 0.8333333333333334,
+      "normalized_avg_w_A0Bj": 0.711111111111111
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "star_cnot",
+    "n": 6,
+    "m": 5,
+    "max_sum": 10,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 8,
+    "pareto_pairs": [
+      [
+        5,
+        5
+      ]
+    ],
+    "pauli_time_s": 0.0021,
+    "invariants": {
+      "avg_w_P0": 4.333333333333333,
+      "avg_w_Zj": 2.0,
+      "avg_w_Xj": 1.0,
+      "avg_w_A0Bj": 4.222222222222222,
+      "w2_frac": 0.3333333333333333,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.5950617283950618,
+      "best_pair_comm": 0.8666666666666667,
+      "normalized_avg_w_A0Bj": 0.7037037037037037
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "Y"
+        ],
+        [
+          2,
+          "Y"
+        ],
+        [
+          3,
+          "Y"
+        ],
+        [
+          4,
+          "Y"
+        ],
+        [
+          5,
+          "Y"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Y"
+        ],
+        [
+          2,
+          "Y"
+        ],
+        [
+          3,
+          "Y"
+        ],
+        [
+          4,
+          "Y"
+        ],
+        [
+          5,
+          "Y"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "star_cnot",
+    "n": 7,
+    "m": 6,
+    "max_sum": 12,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 10,
+    "pareto_pairs": [
+      [
+        6,
+        6
+      ]
+    ],
+    "pauli_time_s": 0.0037,
+    "invariants": {
+      "avg_w_P0": 5.0,
+      "avg_w_Zj": 2.0,
+      "avg_w_Xj": 1.0,
+      "avg_w_A0Bj": 4.888888888888889,
+      "w2_frac": 0.3333333333333333,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.6008230452674898,
+      "best_pair_comm": 0.8888888888888888,
+      "normalized_avg_w_A0Bj": 0.6984126984126985
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "X"
+        ],
+        [
+          6,
+          "X"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "X"
+        ],
+        [
+          6,
+          "X"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "star_cnot",
+    "n": 8,
+    "m": 7,
+    "max_sum": 14,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 11,
+    "pareto_pairs": [
+      [
+        7,
+        7
+      ]
+    ],
+    "pauli_time_s": 0.0084,
+    "invariants": {
+      "avg_w_P0": 5.666666666666667,
+      "avg_w_Zj": 2.0,
+      "avg_w_Xj": 1.0,
+      "avg_w_A0Bj": 5.555555555555555,
+      "w2_frac": 0.3333333333333333,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.6049382716049383,
+      "best_pair_comm": 0.9047619047619048,
+      "normalized_avg_w_A0Bj": 0.6944444444444444
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "Y"
+        ],
+        [
+          2,
+          "Y"
+        ],
+        [
+          3,
+          "Y"
+        ],
+        [
+          4,
+          "Y"
+        ],
+        [
+          5,
+          "Y"
+        ],
+        [
+          6,
+          "Y"
+        ],
+        [
+          7,
+          "Y"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Y"
+        ],
+        [
+          2,
+          "Y"
+        ],
+        [
+          3,
+          "Y"
+        ],
+        [
+          4,
+          "Y"
+        ],
+        [
+          5,
+          "Y"
+        ],
+        [
+          6,
+          "Y"
+        ],
+        [
+          7,
+          "Y"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "rev_star_cnot",
+    "n": 4,
+    "m": 3,
+    "max_sum": 6,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 6,
+    "pareto_pairs": [
+      [
+        3,
+        3
+      ]
+    ],
+    "pauli_time_s": 0.0009,
+    "invariants": {
+      "avg_w_P0": 3.0,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 2.0,
+      "avg_w_A0Bj": 2.888888888888889,
+      "w2_frac": 0.3333333333333333,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.5720164609053497,
+      "best_pair_comm": 0.7777777777777778,
+      "normalized_avg_w_A0Bj": 0.7222222222222222
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "rev_star_cnot",
+    "n": 5,
+    "m": 4,
+    "max_sum": 8,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 7,
+    "pareto_pairs": [
+      [
+        4,
+        4
+      ]
+    ],
+    "pauli_time_s": 0.002,
+    "invariants": {
+      "avg_w_P0": 3.6666666666666665,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 2.0,
+      "avg_w_A0Bj": 3.5555555555555554,
+      "w2_frac": 0.3333333333333333,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.5864197530864198,
+      "best_pair_comm": 0.8333333333333334,
+      "normalized_avg_w_A0Bj": 0.711111111111111
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Z"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "rev_star_cnot",
+    "n": 6,
+    "m": 5,
+    "max_sum": 10,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 8,
+    "pareto_pairs": [
+      [
+        5,
+        5
+      ]
+    ],
+    "pauli_time_s": 0.0057,
+    "invariants": {
+      "avg_w_P0": 4.333333333333333,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 2.0,
+      "avg_w_A0Bj": 4.222222222222222,
+      "w2_frac": 0.3333333333333333,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.5950617283950618,
+      "best_pair_comm": 0.8666666666666667,
+      "normalized_avg_w_A0Bj": 0.7037037037037037
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Z"
+        ],
+        [
+          5,
+          "Z"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Z"
+        ],
+        [
+          5,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "rev_star_cnot",
+    "n": 7,
+    "m": 6,
+    "max_sum": 12,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 10,
+    "pareto_pairs": [
+      [
+        6,
+        6
+      ]
+    ],
+    "pauli_time_s": 0.0264,
+    "invariants": {
+      "avg_w_P0": 5.0,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 2.0,
+      "avg_w_A0Bj": 4.888888888888889,
+      "w2_frac": 0.3333333333333333,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.6008230452674898,
+      "best_pair_comm": 0.8888888888888888,
+      "normalized_avg_w_A0Bj": 0.6984126984126985
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Z"
+        ],
+        [
+          5,
+          "Z"
+        ],
+        [
+          6,
+          "Z"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Z"
+        ],
+        [
+          5,
+          "Z"
+        ],
+        [
+          6,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "rev_star_cnot",
+    "n": 8,
+    "m": 7,
+    "max_sum": 14,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 11,
+    "pareto_pairs": [
+      [
+        7,
+        7
+      ]
+    ],
+    "pauli_time_s": 0.0782,
+    "invariants": {
+      "avg_w_P0": 5.666666666666667,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 2.0,
+      "avg_w_A0Bj": 5.555555555555555,
+      "w2_frac": 0.3333333333333333,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.6049382716049383,
+      "best_pair_comm": 0.9047619047619048,
+      "normalized_avg_w_A0Bj": 0.6944444444444444
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Z"
+        ],
+        [
+          5,
+          "Z"
+        ],
+        [
+          6,
+          "Z"
+        ],
+        [
+          7,
+          "Z"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Z"
+        ],
+        [
+          5,
+          "Z"
+        ],
+        [
+          6,
+          "Z"
+        ],
+        [
+          7,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "bidir_star_cnot",
+    "n": 4,
+    "m": 3,
+    "max_sum": 6,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 6,
+    "pareto_pairs": [
+      [
+        3,
+        3
+      ]
+    ],
+    "pauli_time_s": 0.0008,
+    "invariants": {
+      "avg_w_P0": 3.6666666666666665,
+      "avg_w_Zj": 3.0,
+      "avg_w_Xj": 2.0,
+      "avg_w_A0Bj": 3.111111111111111,
+      "w2_frac": 0.2222222222222222,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.522633744855967,
+      "best_pair_comm": 0.7407407407407407,
+      "normalized_avg_w_A0Bj": 0.7777777777777778
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "bidir_star_cnot",
+    "n": 5,
+    "m": 4,
+    "max_sum": 8,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 7,
+    "pareto_pairs": [
+      [
+        4,
+        4
+      ]
+    ],
+    "pauli_time_s": 0.0014,
+    "invariants": {
+      "avg_w_P0": 5.0,
+      "avg_w_Zj": 4.0,
+      "avg_w_Xj": 2.0,
+      "avg_w_A0Bj": 3.7777777777777777,
+      "w2_frac": 0.2222222222222222,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.5308641975308642,
+      "best_pair_comm": 0.7777777777777778,
+      "normalized_avg_w_A0Bj": 0.7555555555555555
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Z"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "bidir_star_cnot",
+    "n": 6,
+    "m": 5,
+    "max_sum": 10,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 8,
+    "pareto_pairs": [
+      [
+        5,
+        5
+      ]
+    ],
+    "pauli_time_s": 0.0117,
+    "invariants": {
+      "avg_w_P0": 5.666666666666667,
+      "avg_w_Zj": 5.0,
+      "avg_w_Xj": 2.0,
+      "avg_w_A0Bj": 4.666666666666667,
+      "w2_frac": 0.2222222222222222,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.5358024691358024,
+      "best_pair_comm": 0.8,
+      "normalized_avg_w_A0Bj": 0.7777777777777778
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Z"
+        ],
+        [
+          5,
+          "Z"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Z"
+        ],
+        [
+          5,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "bidir_star_cnot",
+    "n": 7,
+    "m": 6,
+    "max_sum": 12,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 10,
+    "pareto_pairs": [
+      [
+        6,
+        6
+      ]
+    ],
+    "pauli_time_s": 0.0116,
+    "invariants": {
+      "avg_w_P0": 7.0,
+      "avg_w_Zj": 6.0,
+      "avg_w_Xj": 2.0,
+      "avg_w_A0Bj": 5.333333333333333,
+      "w2_frac": 0.2222222222222222,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.5308641975308642,
+      "best_pair_comm": 0.8148148148148148,
+      "normalized_avg_w_A0Bj": 0.7619047619047619
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Z"
+        ],
+        [
+          5,
+          "Z"
+        ],
+        [
+          6,
+          "Z"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Z"
+        ],
+        [
+          5,
+          "Z"
+        ],
+        [
+          6,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "bidir_star_cnot",
+    "n": 8,
+    "m": 7,
+    "max_sum": 14,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 11,
+    "pareto_pairs": [
+      [
+        7,
+        7
+      ]
+    ],
+    "pauli_time_s": 0.0568,
+    "invariants": {
+      "avg_w_P0": 7.666666666666667,
+      "avg_w_Zj": 7.0,
+      "avg_w_Xj": 2.0,
+      "avg_w_A0Bj": 6.222222222222222,
+      "w2_frac": 0.2222222222222222,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.5414462081128748,
+      "best_pair_comm": 0.8253968253968254,
+      "normalized_avg_w_A0Bj": 0.7777777777777778
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Z"
+        ],
+        [
+          5,
+          "Z"
+        ],
+        [
+          6,
+          "Z"
+        ],
+        [
+          7,
+          "Z"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Z"
+        ],
+        [
+          5,
+          "Z"
+        ],
+        [
+          6,
+          "Z"
+        ],
+        [
+          7,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "ghz_enc_cliff",
+    "n": 4,
+    "m": 3,
+    "max_sum": 6,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 6,
+    "pareto_pairs": [
+      [
+        3,
+        3
+      ]
+    ],
+    "pauli_time_s": 0.0013,
+    "invariants": {
+      "avg_w_P0": 3.0,
+      "avg_w_Zj": 2.0,
+      "avg_w_Xj": 1.0,
+      "avg_w_A0Bj": 2.888888888888889,
+      "w2_frac": 0.3333333333333333,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.5720164609053497,
+      "best_pair_comm": 0.7777777777777778,
+      "normalized_avg_w_A0Bj": 0.7222222222222222
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "Z",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "ghz_enc_cliff",
+    "n": 5,
+    "m": 4,
+    "max_sum": 8,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 7,
+    "pareto_pairs": [
+      [
+        4,
+        4
+      ]
+    ],
+    "pauli_time_s": 0.0062,
+    "invariants": {
+      "avg_w_P0": 3.6666666666666665,
+      "avg_w_Zj": 2.0,
+      "avg_w_Xj": 1.0,
+      "avg_w_A0Bj": 3.5555555555555554,
+      "w2_frac": 0.3333333333333333,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.5864197530864198,
+      "best_pair_comm": 0.8333333333333334,
+      "normalized_avg_w_A0Bj": 0.711111111111111
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "Z",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "ghz_enc_cliff",
+    "n": 6,
+    "m": 5,
+    "max_sum": 10,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 8,
+    "pareto_pairs": [
+      [
+        5,
+        5
+      ]
+    ],
+    "pauli_time_s": 0.0242,
+    "invariants": {
+      "avg_w_P0": 4.333333333333333,
+      "avg_w_Zj": 2.0,
+      "avg_w_Xj": 1.0,
+      "avg_w_A0Bj": 4.222222222222222,
+      "w2_frac": 0.3333333333333333,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.5950617283950618,
+      "best_pair_comm": 0.8666666666666667,
+      "normalized_avg_w_A0Bj": 0.7037037037037037
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "Z",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "X"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "X"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "ghz_enc_cliff",
+    "n": 7,
+    "m": 6,
+    "max_sum": 12,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 10,
+    "pareto_pairs": [
+      [
+        6,
+        6
+      ]
+    ],
+    "pauli_time_s": 0.1321,
+    "invariants": {
+      "avg_w_P0": 5.0,
+      "avg_w_Zj": 2.0,
+      "avg_w_Xj": 1.0,
+      "avg_w_A0Bj": 4.888888888888889,
+      "w2_frac": 0.3333333333333333,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.6008230452674898,
+      "best_pair_comm": 0.8888888888888888,
+      "normalized_avg_w_A0Bj": 0.6984126984126985
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "Z",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "X"
+        ],
+        [
+          6,
+          "X"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "X"
+        ],
+        [
+          6,
+          "X"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "ghz_enc_cliff",
+    "n": 8,
+    "m": 7,
+    "max_sum": 14,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 11,
+    "pareto_pairs": [
+      [
+        7,
+        7
+      ]
+    ],
+    "pauli_time_s": 0.6932,
+    "invariants": {
+      "avg_w_P0": 5.666666666666667,
+      "avg_w_Zj": 2.0,
+      "avg_w_Xj": 1.0,
+      "avg_w_A0Bj": 5.555555555555555,
+      "w2_frac": 0.3333333333333333,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.6049382716049383,
+      "best_pair_comm": 0.9047619047619048,
+      "normalized_avg_w_A0Bj": 0.6944444444444444
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "Z",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "X"
+        ],
+        [
+          6,
+          "X"
+        ],
+        [
+          7,
+          "X"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "X"
+        ],
+        [
+          6,
+          "X"
+        ],
+        [
+          7,
+          "X"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_P_n",
+    "n": 4,
+    "m": 3,
+    "max_sum": 6,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 6,
+    "pareto_pairs": [
+      [
+        3,
+        3
+      ]
+    ],
+    "pauli_time_s": 0.0011,
+    "invariants": {
+      "avg_w_P0": 1.6666666666666667,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 2.6666666666666665,
+      "avg_w_A0Bj": 2.888888888888889,
+      "w2_frac": 0.25925925925925924,
+      "w2_sender_site_frac": 0.18518518518518517,
+      "w2_sym_sender_site_frac": 0.18518518518518517,
+      "comm_frac": 0.4842249657064472,
+      "best_pair_comm": 0.5802469135802469,
+      "normalized_avg_w_A0Bj": 0.7222222222222222
+    },
+    "witness_sample": {
+      "A": "Z",
+      "A_prime": "Z",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_P_n",
+    "n": 5,
+    "m": 4,
+    "max_sum": 8,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 7,
+    "pareto_pairs": [
+      [
+        4,
+        4
+      ]
+    ],
+    "pauli_time_s": 0.003,
+    "invariants": {
+      "avg_w_P0": 1.6666666666666667,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 2.75,
+      "avg_w_A0Bj": 3.1666666666666665,
+      "w2_frac": 0.2222222222222222,
+      "w2_sender_site_frac": 0.16666666666666666,
+      "w2_sym_sender_site_frac": 0.16666666666666666,
+      "comm_frac": 0.4691358024691358,
+      "best_pair_comm": 0.6666666666666666,
+      "normalized_avg_w_A0Bj": 0.6333333333333333
+    },
+    "witness_sample": {
+      "A": "Z",
+      "A_prime": "Z",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "Z"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_P_n",
+    "n": 6,
+    "m": 5,
+    "max_sum": 10,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 8,
+    "pareto_pairs": [
+      [
+        5,
+        5
+      ]
+    ],
+    "pauli_time_s": 0.0071,
+    "invariants": {
+      "avg_w_P0": 1.6666666666666667,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 2.8,
+      "avg_w_A0Bj": 3.3333333333333335,
+      "w2_frac": 0.2,
+      "w2_sender_site_frac": 0.15555555555555556,
+      "w2_sym_sender_site_frac": 0.15555555555555556,
+      "comm_frac": 0.4528395061728395,
+      "best_pair_comm": 0.7244444444444444,
+      "normalized_avg_w_A0Bj": 0.5555555555555556
+    },
+    "witness_sample": {
+      "A": "Z",
+      "A_prime": "Z",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "Z"
+        ],
+        [
+          5,
+          "Z"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "Z"
+        ],
+        [
+          5,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_P_n",
+    "n": 7,
+    "m": 6,
+    "max_sum": 12,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 10,
+    "pareto_pairs": [
+      [
+        6,
+        6
+      ]
+    ],
+    "pauli_time_s": 0.0242,
+    "invariants": {
+      "avg_w_P0": 1.6666666666666667,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 2.8333333333333335,
+      "avg_w_A0Bj": 3.4444444444444446,
+      "w2_frac": 0.18518518518518517,
+      "w2_sender_site_frac": 0.14814814814814814,
+      "w2_sym_sender_site_frac": 0.14814814814814814,
+      "comm_frac": 0.438957475994513,
+      "best_pair_comm": 0.7654320987654321,
+      "normalized_avg_w_A0Bj": 0.4920634920634921
+    },
+    "witness_sample": {
+      "A": "Z",
+      "A_prime": "Z",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "Z"
+        ],
+        [
+          5,
+          "X"
+        ],
+        [
+          6,
+          "Z"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "Z"
+        ],
+        [
+          5,
+          "X"
+        ],
+        [
+          6,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_P_n",
+    "n": 8,
+    "m": 7,
+    "max_sum": 14,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 11,
+    "pareto_pairs": [
+      [
+        7,
+        7
+      ]
+    ],
+    "pauli_time_s": 0.0631,
+    "invariants": {
+      "avg_w_P0": 1.6666666666666667,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 2.857142857142857,
+      "avg_w_A0Bj": 3.5238095238095237,
+      "w2_frac": 0.1746031746031746,
+      "w2_sender_site_frac": 0.14285714285714285,
+      "w2_sym_sender_site_frac": 0.14285714285714285,
+      "comm_frac": 0.4275636180398085,
+      "best_pair_comm": 0.7959183673469388,
+      "normalized_avg_w_A0Bj": 0.44047619047619047
+    },
+    "witness_sample": {
+      "A": "Z",
+      "A_prime": "Z",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "Z"
+        ],
+        [
+          5,
+          "X"
+        ],
+        [
+          6,
+          "Z"
+        ],
+        [
+          7,
+          "Z"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "Z"
+        ],
+        [
+          5,
+          "X"
+        ],
+        [
+          6,
+          "Z"
+        ],
+        [
+          7,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_C_n",
+    "n": 4,
+    "m": 3,
+    "max_sum": 6,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 6,
+    "pareto_pairs": [
+      [
+        3,
+        3
+      ]
+    ],
+    "pauli_time_s": 0.0007,
+    "invariants": {
+      "avg_w_P0": 2.3333333333333335,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 3.0,
+      "avg_w_A0Bj": 2.888888888888889,
+      "w2_frac": 0.5555555555555556,
+      "w2_sender_site_frac": 0.4074074074074074,
+      "w2_sym_sender_site_frac": 0.4074074074074074,
+      "comm_frac": 0.49519890260631,
+      "best_pair_comm": 0.6790123456790124,
+      "normalized_avg_w_A0Bj": 0.7222222222222222
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_C_n",
+    "n": 5,
+    "m": 4,
+    "max_sum": 8,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 7,
+    "pareto_pairs": [
+      [
+        4,
+        4
+      ]
+    ],
+    "pauli_time_s": 0.001,
+    "invariants": {
+      "avg_w_P0": 2.3333333333333335,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 3.0,
+      "avg_w_A0Bj": 3.3333333333333335,
+      "w2_frac": 0.3333333333333333,
+      "w2_sender_site_frac": 0.2222222222222222,
+      "w2_sym_sender_site_frac": 0.2222222222222222,
+      "comm_frac": 0.49382716049382713,
+      "best_pair_comm": 0.6666666666666666,
+      "normalized_avg_w_A0Bj": 0.6666666666666667
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Z"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_C_n",
+    "n": 6,
+    "m": 5,
+    "max_sum": 10,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 8,
+    "pareto_pairs": [
+      [
+        5,
+        5
+      ]
+    ],
+    "pauli_time_s": 0.0015,
+    "invariants": {
+      "avg_w_P0": 2.3333333333333335,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 3.0,
+      "avg_w_A0Bj": 3.6,
+      "w2_frac": 0.28888888888888886,
+      "w2_sender_site_frac": 0.2,
+      "w2_sym_sender_site_frac": 0.2,
+      "comm_frac": 0.4804938271604938,
+      "best_pair_comm": 0.7244444444444444,
+      "normalized_avg_w_A0Bj": 0.6
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "Z"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_C_n",
+    "n": 7,
+    "m": 6,
+    "max_sum": 12,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 10,
+    "pareto_pairs": [
+      [
+        6,
+        6
+      ]
+    ],
+    "pauli_time_s": 0.0023,
+    "invariants": {
+      "avg_w_P0": 2.3333333333333335,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 3.0,
+      "avg_w_A0Bj": 3.7777777777777777,
+      "w2_frac": 0.25925925925925924,
+      "w2_sender_site_frac": 0.18518518518518517,
+      "w2_sym_sender_site_frac": 0.18518518518518517,
+      "comm_frac": 0.4663923182441701,
+      "best_pair_comm": 0.7654320987654321,
+      "normalized_avg_w_A0Bj": 0.5396825396825397
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "Z"
+        ],
+        [
+          6,
+          "Z"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "Z"
+        ],
+        [
+          6,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_C_n",
+    "n": 8,
+    "m": 7,
+    "max_sum": 14,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 11,
+    "pareto_pairs": [
+      [
+        7,
+        7
+      ]
+    ],
+    "pauli_time_s": 0.0038,
+    "invariants": {
+      "avg_w_P0": 2.3333333333333335,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 3.0,
+      "avg_w_A0Bj": 3.9047619047619047,
+      "w2_frac": 0.23809523809523808,
+      "w2_sender_site_frac": 0.1746031746031746,
+      "w2_sym_sender_site_frac": 0.1746031746031746,
+      "comm_frac": 0.45376669186192997,
+      "best_pair_comm": 0.7959183673469388,
+      "normalized_avg_w_A0Bj": 0.4880952380952381
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "Z"
+        ],
+        [
+          6,
+          "X"
+        ],
+        [
+          7,
+          "Z"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "Z"
+        ],
+        [
+          6,
+          "X"
+        ],
+        [
+          7,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_star",
+    "n": 4,
+    "m": 3,
+    "max_sum": 6,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 6,
+    "pareto_pairs": [
+      [
+        3,
+        3
+      ]
+    ],
+    "pauli_time_s": 0.0006,
+    "invariants": {
+      "avg_w_P0": 3.0,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 2.0,
+      "avg_w_A0Bj": 2.888888888888889,
+      "w2_frac": 0.3333333333333333,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.5720164609053497,
+      "best_pair_comm": 0.7777777777777778,
+      "normalized_avg_w_A0Bj": 0.7222222222222222
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_star",
+    "n": 5,
+    "m": 4,
+    "max_sum": 8,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 7,
+    "pareto_pairs": [
+      [
+        4,
+        4
+      ]
+    ],
+    "pauli_time_s": 0.0011,
+    "invariants": {
+      "avg_w_P0": 3.6666666666666665,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 2.0,
+      "avg_w_A0Bj": 3.5555555555555554,
+      "w2_frac": 0.3333333333333333,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.5864197530864198,
+      "best_pair_comm": 0.8333333333333334,
+      "normalized_avg_w_A0Bj": 0.711111111111111
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_star",
+    "n": 6,
+    "m": 5,
+    "max_sum": 10,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 8,
+    "pareto_pairs": [
+      [
+        5,
+        5
+      ]
+    ],
+    "pauli_time_s": 0.002,
+    "invariants": {
+      "avg_w_P0": 4.333333333333333,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 2.0,
+      "avg_w_A0Bj": 4.222222222222222,
+      "w2_frac": 0.3333333333333333,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.5950617283950618,
+      "best_pair_comm": 0.8666666666666667,
+      "normalized_avg_w_A0Bj": 0.7037037037037037
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "X"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "X"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_star",
+    "n": 7,
+    "m": 6,
+    "max_sum": 12,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 10,
+    "pareto_pairs": [
+      [
+        6,
+        6
+      ]
+    ],
+    "pauli_time_s": 0.0037,
+    "invariants": {
+      "avg_w_P0": 5.0,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 2.0,
+      "avg_w_A0Bj": 4.888888888888889,
+      "w2_frac": 0.3333333333333333,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.6008230452674898,
+      "best_pair_comm": 0.8888888888888888,
+      "normalized_avg_w_A0Bj": 0.6984126984126985
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "X"
+        ],
+        [
+          6,
+          "X"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "X"
+        ],
+        [
+          6,
+          "X"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_star",
+    "n": 8,
+    "m": 7,
+    "max_sum": 14,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 11,
+    "pareto_pairs": [
+      [
+        7,
+        7
+      ]
+    ],
+    "pauli_time_s": 0.0078,
+    "invariants": {
+      "avg_w_P0": 5.666666666666667,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 2.0,
+      "avg_w_A0Bj": 5.555555555555555,
+      "w2_frac": 0.3333333333333333,
+      "w2_sender_site_frac": 0.1111111111111111,
+      "w2_sym_sender_site_frac": 0.1111111111111111,
+      "comm_frac": 0.6049382716049383,
+      "best_pair_comm": 0.9047619047619048,
+      "normalized_avg_w_A0Bj": 0.6944444444444444
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "X"
+        ],
+        [
+          6,
+          "X"
+        ],
+        [
+          7,
+          "X"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "X"
+        ],
+        [
+          6,
+          "X"
+        ],
+        [
+          7,
+          "X"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_K_n",
+    "n": 4,
+    "m": 3,
+    "max_sum": 6,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 6,
+    "pareto_pairs": [
+      [
+        3,
+        3
+      ]
+    ],
+    "pauli_time_s": 0.0007,
+    "invariants": {
+      "avg_w_P0": 3.0,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 4.0,
+      "avg_w_A0Bj": 2.4444444444444446,
+      "w2_frac": 0.5555555555555556,
+      "w2_sender_site_frac": 0.5555555555555556,
+      "w2_sym_sender_site_frac": 0.5555555555555556,
+      "comm_frac": 0.4074074074074074,
+      "best_pair_comm": 0.6666666666666666,
+      "normalized_avg_w_A0Bj": 0.6111111111111112
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "Y",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Y"
+        ],
+        [
+          2,
+          "Y"
+        ],
+        [
+          3,
+          "Y"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_K_n",
+    "n": 5,
+    "m": 4,
+    "max_sum": 8,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 7,
+    "pareto_pairs": [
+      [
+        4,
+        4
+      ]
+    ],
+    "pauli_time_s": 0.0009,
+    "invariants": {
+      "avg_w_P0": 3.6666666666666665,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 5.0,
+      "avg_w_A0Bj": 2.888888888888889,
+      "w2_frac": 0.5555555555555556,
+      "w2_sender_site_frac": 0.5555555555555556,
+      "w2_sym_sender_site_frac": 0.5555555555555556,
+      "comm_frac": 0.4012345679012346,
+      "best_pair_comm": 0.7222222222222222,
+      "normalized_avg_w_A0Bj": 0.5777777777777777
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Z"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_K_n",
+    "n": 6,
+    "m": 5,
+    "max_sum": 10,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 8,
+    "pareto_pairs": [
+      [
+        5,
+        5
+      ]
+    ],
+    "pauli_time_s": 0.0017,
+    "invariants": {
+      "avg_w_P0": 4.333333333333333,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 6.0,
+      "avg_w_A0Bj": 3.3333333333333335,
+      "w2_frac": 0.5555555555555556,
+      "w2_sender_site_frac": 0.5555555555555556,
+      "w2_sym_sender_site_frac": 0.5555555555555556,
+      "comm_frac": 0.39753086419753086,
+      "best_pair_comm": 0.7555555555555555,
+      "normalized_avg_w_A0Bj": 0.5555555555555556
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "Y",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "X"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Y"
+        ],
+        [
+          2,
+          "Y"
+        ],
+        [
+          3,
+          "Y"
+        ],
+        [
+          4,
+          "Y"
+        ],
+        [
+          5,
+          "Y"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_K_n",
+    "n": 7,
+    "m": 6,
+    "max_sum": 12,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 10,
+    "pareto_pairs": [
+      [
+        6,
+        6
+      ]
+    ],
+    "pauli_time_s": 0.0022,
+    "invariants": {
+      "avg_w_P0": 5.0,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 7.0,
+      "avg_w_A0Bj": 3.7777777777777777,
+      "w2_frac": 0.5555555555555556,
+      "w2_sender_site_frac": 0.5555555555555556,
+      "w2_sym_sender_site_frac": 0.5555555555555556,
+      "comm_frac": 0.3950617283950617,
+      "best_pair_comm": 0.7777777777777778,
+      "normalized_avg_w_A0Bj": 0.5396825396825397
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Z"
+        ],
+        [
+          5,
+          "Z"
+        ],
+        [
+          6,
+          "Z"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Z"
+        ],
+        [
+          2,
+          "Z"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "Z"
+        ],
+        [
+          5,
+          "Z"
+        ],
+        [
+          6,
+          "Z"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_K_n",
+    "n": 8,
+    "m": 7,
+    "max_sum": 14,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 11,
+    "pareto_pairs": [
+      [
+        7,
+        7
+      ]
+    ],
+    "pauli_time_s": 0.0039,
+    "invariants": {
+      "avg_w_P0": 5.666666666666667,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 8.0,
+      "avg_w_A0Bj": 4.222222222222222,
+      "w2_frac": 0.5555555555555556,
+      "w2_sender_site_frac": 0.5555555555555556,
+      "w2_sym_sender_site_frac": 0.5555555555555556,
+      "comm_frac": 0.3932980599647266,
+      "best_pair_comm": 0.7936507936507936,
+      "normalized_avg_w_A0Bj": 0.5277777777777778
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "Y",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "X"
+        ],
+        [
+          6,
+          "X"
+        ],
+        [
+          7,
+          "X"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "Y"
+        ],
+        [
+          2,
+          "Y"
+        ],
+        [
+          3,
+          "Y"
+        ],
+        [
+          4,
+          "Y"
+        ],
+        [
+          5,
+          "Y"
+        ],
+        [
+          6,
+          "Y"
+        ],
+        [
+          7,
+          "Y"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_K_2m",
+    "n": 4,
+    "m": 3,
+    "max_sum": 6,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 6,
+    "pareto_pairs": [
+      [
+        3,
+        3
+      ]
+    ],
+    "pauli_time_s": 0.0007,
+    "invariants": {
+      "avg_w_P0": 2.3333333333333335,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 3.0,
+      "avg_w_A0Bj": 2.888888888888889,
+      "w2_frac": 0.5555555555555556,
+      "w2_sender_site_frac": 0.4074074074074074,
+      "w2_sym_sender_site_frac": 0.4074074074074074,
+      "comm_frac": 0.49519890260631,
+      "best_pair_comm": 0.6790123456790124,
+      "normalized_avg_w_A0Bj": 0.7222222222222222
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_K_2m",
+    "n": 5,
+    "m": 4,
+    "max_sum": 8,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 7,
+    "pareto_pairs": [
+      [
+        4,
+        4
+      ]
+    ],
+    "pauli_time_s": 0.0011,
+    "invariants": {
+      "avg_w_P0": 3.0,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 3.25,
+      "avg_w_A0Bj": 3.5,
+      "w2_frac": 0.3888888888888889,
+      "w2_sender_site_frac": 0.2222222222222222,
+      "w2_sym_sender_site_frac": 0.2222222222222222,
+      "comm_frac": 0.5185185185185185,
+      "best_pair_comm": 0.6666666666666666,
+      "normalized_avg_w_A0Bj": 0.7
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_K_2m",
+    "n": 6,
+    "m": 5,
+    "max_sum": 10,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 8,
+    "pareto_pairs": [
+      [
+        5,
+        5
+      ]
+    ],
+    "pauli_time_s": 0.0017,
+    "invariants": {
+      "avg_w_P0": 3.6666666666666665,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 3.4,
+      "avg_w_A0Bj": 4.133333333333334,
+      "w2_frac": 0.37777777777777777,
+      "w2_sender_site_frac": 0.2,
+      "w2_sym_sender_site_frac": 0.2,
+      "comm_frac": 0.5358024691358024,
+      "best_pair_comm": 0.7244444444444444,
+      "normalized_avg_w_A0Bj": 0.688888888888889
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "X"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "X"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_K_2m",
+    "n": 7,
+    "m": 6,
+    "max_sum": 12,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 10,
+    "pareto_pairs": [
+      [
+        6,
+        6
+      ]
+    ],
+    "pauli_time_s": 0.0029,
+    "invariants": {
+      "avg_w_P0": 4.333333333333333,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 3.5,
+      "avg_w_A0Bj": 4.777777777777778,
+      "w2_frac": 0.37037037037037035,
+      "w2_sender_site_frac": 0.18518518518518517,
+      "w2_sym_sender_site_frac": 0.18518518518518517,
+      "comm_frac": 0.5486968449931413,
+      "best_pair_comm": 0.7654320987654321,
+      "normalized_avg_w_A0Bj": 0.6825396825396826
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "X"
+        ],
+        [
+          6,
+          "X"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "X"
+        ],
+        [
+          6,
+          "X"
+        ]
+      ]
+    }
+  },
+  {
+    "family": "graph_K_2m",
+    "n": 8,
+    "m": 7,
+    "max_sum": 14,
+    "max_sum_over_m": 2.0,
+    "dw_baseline": 11,
+    "pareto_pairs": [
+      [
+        7,
+        7
+      ]
+    ],
+    "pauli_time_s": 0.0055,
+    "invariants": {
+      "avg_w_P0": 5.0,
+      "avg_w_Zj": 1.0,
+      "avg_w_Xj": 3.5714285714285716,
+      "avg_w_A0Bj": 5.428571428571429,
+      "w2_frac": 0.36507936507936506,
+      "w2_sender_site_frac": 0.1746031746031746,
+      "w2_sym_sender_site_frac": 0.1746031746031746,
+      "comm_frac": 0.5585789871504158,
+      "best_pair_comm": 0.7959183673469388,
+      "normalized_avg_w_A0Bj": 0.6785714285714286
+    },
+    "witness_sample": {
+      "A": "X",
+      "A_prime": "X",
+      "S1": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "X"
+        ],
+        [
+          6,
+          "X"
+        ],
+        [
+          7,
+          "X"
+        ]
+      ],
+      "S2": [
+        [
+          1,
+          "X"
+        ],
+        [
+          2,
+          "X"
+        ],
+        [
+          3,
+          "X"
+        ],
+        [
+          4,
+          "X"
+        ],
+        [
+          5,
+          "X"
+        ],
+        [
+          6,
+          "X"
+        ],
+        [
+          7,
+          "X"
+        ]
+      ]
+    }
+  }
+]
