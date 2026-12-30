@@ -1,4 +1,4 @@
-# WS8 Worker 5 · Golden–Thompson Haar Holevo upper bound
+# Golden–Thompson Haar Holevo upper bound
 
 **Result.** Lean 4.20.0 verifies the five-step implication from explicit analytic inputs to a uniform bound on two Holevo averages. The three exact finite certificates hold even with up to **n sender choices in each frame simultaneously**. No network dependencies or Mathlib are used. The arithmetic certificates themselves have no axiom dependencies.
 
@@ -25,7 +25,7 @@ The general result uses equal sender and receiver dimension \(d\) and measures i
    \[
    \exp F,\qquad F=2(\ln t+B+n\ln d)-(D-1)s.
    \]
-   At \(t=1,d=2\) this is the audit's \(N_{\rm net}^2D^2e^{-(D-1)s}\), with \(N_{\rm net}=e^B\). Supporting all sender pairs costs \(t^2\). The bad event includes equality at the threshold. Its complement suffices for the weak overlap bound.
+   At \(t=1,d=2\) this is \(N_{\rm net}^2D^2e^{-(D-1)s}\), with \(N_{\rm net}=e^B\). Supporting all sender pairs costs \(t^2\). The bad event includes equality at the threshold. Its complement suffices for the weak overlap bound.
 5. **Combination.** For net operators \(A,B'\), put \(X=A+U^\dagger B'U\). `two_frame_trace_ceiling` combines \(e^{\lambda_{\max}(X)}\le Z(X)\) and Golden–Thompson with a proved double-sum bound to obtain
    \[
    e^{\lambda_{\max}(X)}\le\operatorname{Tr}(e^A U^\dagger e^{B'} U)
@@ -99,7 +99,7 @@ The witness is \(\rho=\operatorname{diag}(1,0,0,1)/2\) at \(n=2\). It has margin
 
 ## Verification
 
-Commands from the worker directory, using the installed Lean 4.20.0 release (arm64-apple-darwin23.6.0, commit 77cfc4d1a4f6) and Lake 5.0.0-77cfc4d. The manifest contains no packages.
+Commands from this directory, using the installed Lean 4.20.0 release (arm64-apple-darwin23.6.0, commit 77cfc4d1a4f6) and Lake 5.0.0-77cfc4d. The manifest contains no packages.
 
 ```sh
 export PATH="$HOME/.elan/bin:$PATH"
@@ -110,7 +110,7 @@ lake build
 lake env lean Audit.lean
 ```
 
-Exact clean [lake build output](build.log), exit code **0**, zero warnings.
+Exact clean `lake build` output, exit code **0**, zero warnings.
 
 ```text
 ✔ [2/12] Built GT.Scalar
@@ -126,4 +126,4 @@ Exact clean [lake build output](build.log), exit code **0**, zero warnings.
 Build completed successfully.
 ```
 
-The [dependency audit](audit.log) ran successfully. Of 73 theorems, 23 have no axiom dependencies, 12 use only `propext`, 2 use `propext` and `Quot.sound`, and 36 use those two plus `Classical.choice`. These are Lean foundations. In particular, `gt_partition_induction` and all three integer certificates have no axiom dependencies. The analytic inputs are parameters and thus do not appear in `#print axioms`. The source has zero global `axiom` declarations and zero `sorry`, `admit` or `native_decide` uses. The files disable the Lean 4.20 experimental `grind` notice via `set_option grind.warning false`. Polynomial identities produced by this tactic are kernel checked.
+The dependency check (`Audit.lean`) ran successfully. Of 73 theorems, 23 have no axiom dependencies, 12 use only `propext`, 2 use `propext` and `Quot.sound`, and 36 use those two plus `Classical.choice`. These are Lean foundations. In particular, `gt_partition_induction` and all three integer certificates have no axiom dependencies. The analytic inputs are parameters and thus do not appear in `#print axioms`. The source has zero global `axiom` declarations and zero `sorry`, `admit` or `native_decide` uses. The files disable the Lean 4.20 experimental `grind` notice via `set_option grind.warning false`. Polynomial identities produced by this tactic are kernel checked.

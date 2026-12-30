@@ -1,7 +1,7 @@
 # Computational Lab Report — Universal Factorization Exclusivity
 
-**Workspace:** `objectivity-exclusivity/ws6_universal_exclusivity/computational_lab/`  
-**Date:** 2026-12-29  
+> The [theorem sheet](../../docs/OPTION_A_MASTER_SYNTHESIS.md) has the corrected final statements. Where this page differs, the sheet is right.
+
 **Baseline:** Paper 4 (`paper4_objectivity_exclusivity/paper/manuscript.tex`), anchored domain-wall CNOT chain (`th:wall`): $M(m) = \lfloor 3m/2 \rfloor + 1$ for $n \ge 5$, and $(3,3)$ ($M=6$) at $n=4$, where $m = n-1$.
 
 ## Scripts & Data Artifacts

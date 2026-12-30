@@ -1,7 +1,5 @@
 # Two-frame Holevo exclusivity from conditional logarithms
 
-**Workstream 8 · Worker 3 · Replacement for WS7-1.4**
-
 ## 1. Statement and scope
 
 Consider two coordinate descriptions of the same density operator, $\rho$ and $U\rho U^\dagger$. In each description let a sender $S$ of dimension $q$ have $m\ge1$ disjoint receivers $E_j$ of dimension $d$, with $D=qd^m$. The tensor factors exhaust the system. For equal dimensions write $n=m+1$. All $n$ choices of sender per frame are allowed. More generally let $F$ be the number of fixed layouts per frame, including the choice of sender. Layouts are specified independently of $U$.
@@ -117,7 +115,7 @@ Cover axes modulo sign in chordal distance $r\le1$ by a maximal separated set. C
 $$
  N(r,h)=\frac8{r^2}(1+L/h)^6 .
 $$
-Since $|\nabla f|\le1$, log approximation costs at most $2h$ in norm for the block diagonal operator. Changing the axis costs at most $Lr/2$ by $\|H_+-H_-\|\le L$. With $h=3\delta/8$ and $r=\delta/(2L)$,
+Since $|\nabla f|\le1$, log approximation costs at most $2h$ in norm for the block diagonal operator. Changing the axis costs at most $Lr/2$ by $\|H_+-H_-\|\le L$. With $h=3\delta/8$ and $r=\delta/(2L)$, for $\delta\le2L$,
 $$
  N_P=32(L/\delta)^2(1+8L/(3\delta))^6,\qquad E_P=R+\delta .
 $$
@@ -170,7 +168,7 @@ A sufficient normalized threshold is $\max z_U\le 2^{m\Delta}e^{-2mE}/(qD)$. The
 A smaller threshold follows without the $D^2$ factor. For $0\le a<s$ convexity and tail integration give
 $$
  \Pr(z_U\ge s)\le\frac{\mathbb E(z_U-a)_+}{s-a}
- \le \frac{(1-a)^D}{D(s-a)}.
+ \le \frac{(1-a)_+^D}{D(s-a)}.
 $$
 For $1/D<s<1$, differentiation minimizes this expression at $a=(Ds-1)/(D-1)$, giving $(1-a)^{D-1}$. Set $a=1-e^{-B/(D-1)}$, hence $s=T_H/D$. This is the smallest threshold certified by this optimized positive-part bound. A union bound over $F^2N^{2m}$ pairs now gives failure at most $\eta$. No independence between overlaps is used. This proves Theorem 2. The event precedes every state, measurement and sender optimization.
 
@@ -281,7 +279,7 @@ $$
  \ell_c=\min\{n,\lceil 2.5\log_2(4k)\rceil\},\qquad
  J=4n\ell_c^2(5e)^{\ell_c}.
 $$
-The external inputs are the local moment-gap identity and bounds in [Haferkamp, equations (9)–(12), Definition 2](https://arxiv.org/pdf/2203.16571#page=4), restating [Brandão, Harrow and Horodecki, Lemmas 16 and 18 and equation (41)](https://arxiv.org/pdf/1208.0692#page=14). In the notation of the cited periodic model the one-step $g_k$ is $1-\Delta_n/n$, the local moment Hamiltonian gap obeys $\Delta_{\ell_c}\ge1/[\ell_c(5e)^{\ell_c}]$, and for $n\ge\lceil2.5\log_2(4k)\rceil$ one has $\Delta_n\ge\Delta_{\ell_c}/(4\ell_c)$. In the complementary range use the direct gap at $\ell_c=n$. Thus $g_k\le1-1/J$ in both cases.
+The external inputs are the local moment-gap identity and bounds in [Haferkamp, equations (9)–(12), Definition 2](https://arxiv.org/pdf/2203.16571#page=4), restating [Brandão, Harrow and Horodecki, Lemmas 16 and 18 and equation (41)](https://arxiv.org/pdf/1208.0692#page=14). The original source uses an open chain with $n-1$ bonds, not a ring; the serial depth below holds for the ring used here. In the notation of the cited periodic model the one-step $g_k$ is $1-\Delta_n/n$, the local moment Hamiltonian gap obeys $\Delta_{\ell_c}\ge1/[\ell_c(5e)^{\ell_c}]$, and for $n\ge\lceil2.5\log_2(4k)\rceil$ one has $\Delta_n\ge\Delta_{\ell_c}/(4\ell_c)$. In the complementary range use the direct gap at $\ell_c=n$. Thus $g_k\le1-1/J$ in both cases.
 
 The Haar moment is a projection fixed on either side by every moment operator. Independence makes the difference after $a$ steps the $a$th power of the one-step difference. Hence $g_k^{\rm circuit}\le e^{-a/J}$. For $k=k_{1/2}$ the following integer depth suffices.
 $$

@@ -1,97 +1,85 @@
 # At Most One Clear World
-### Universal Factorization Exclusivity & Preferred-Space Selection in Quantum Mechanics
 
-> **If a quantum universe of n qubits is sliced into "objects" in two generic, incompatible ways, can both observers see a clear, redundant classical world?**
+> **A quantum universe of n qubits can be sliced into "objects" in many ways. Can two different slicings both show a clear, classical world?**
 >
-> **Above 4 qubits, almost never:** `1 ≤ max_ψ (c₁(ψ) + c₂(ψ)) ≤ 1 + (2 log₂ n + O(1)) / (n − 1)` with probability `1 − 2⁻ᶱ⁽ⁿ²⁾` over Haar-random factorization changes.
+> **For almost every random slicing, no:** `c₁ + c₂ ≤ 1 + (2 log₂ n + O(1)) / (n − 1)`
 
-**Author:** Ishaan Goyal (Independent Researcher)  
-**Google Doc companion:** [At Most One Clear World — Option A Complete Research Pack](https://docs.google.com/document/d/1HKBIKEE99SLbiLCDhfU61qM7YTWViPnjMd6WorXC3_I/edit)
+**Author:** Ishaan Goyal (independent researcher)
 
-> **Honest verification status:** This is an AI-assisted independent research repository (Codex / Astra, Gemini, Claude) featuring adversarial cross-audits, standalone Python replications (`python3 -B`, assertions enabled), and a **Lean 4.20.0** formalization of the algebraic/symplectic/counterexample core (`lake build` green, **0 `sorry`, 0 `axiom`, 0 warnings**). **Independent human peer review and a full prior-art read-through remain pending.**
+## The idea
 
----
+A fact is objective when many separate pieces of the environment each carry a copy of it, so everyone who looks agrees.
 
-## Headline Results (WS8 Hostile-Referee-Verified!)
+- **Slicing:** a rule for what counts as one object. Slicing 1 might be the original qubits. Slicing 2 is a new set of qubits made by applying a unitary `U` to all of them.
+- **c₁ and c₂ (0 to 1):** how much, on average, one environment qubit in that slicing reveals about the system. `1` is perfectly clear and `0` is noise.
+- **c₁ + c₂ (0 to 2):** `2` means both slicings show a perfectly clear world. `1` means at most one can be perfectly clear.
 
-> **WS8 update (Dec 30, 2026):** All 5 upgrade tracks passed independent hostile referee audit ([`ws8_bulletproof/06_hostile_referee/REFEREE_REPORT.md`](ws8_bulletproof/06_hostile_referee/REFEREE_REPORT.md)) — **ZERO `NEEDS FIX`, ZERO `DISPROVED` on any main theorem** (4 minor wording/domain edits noted).
+## Results
 
-1. **Sharp Golden–Thompson "One Objective World" Theorem (Upgraded to Real Physics!)**
-   - Works for **mixed/noisy states, arbitrary senders, general POVMs, qudits & polynomial-depth periodic local circuits** (no infinite Haar randomness required!):
-     - `n = 20`: `c₁ + c₂ ≤ 1.6198`
-     - `n = 50`: `c₁ + c₂ ≤ 1.2705` (baseline `1.4088`, fail odds `≤ 2⁻⁴⁴⁹.⁸`)
-     - `n = 100`: `c₁ + c₂ ≤ 1.1451` (baseline `1.2227`, fail odds `≤ 2⁻²⁵,⁶⁶⁷`)
-     - `n = 200`: `c₁ + c₂ ≤ 1.0777` (baseline `1.1209`, fail odds `≤ 2⁻¹⁵⁸,⁹³⁵`)
-   - **No "half-and-half" (`0.5 + 0.5`) escape:** Exact limiting symmetric midpoint for projective sender measurements drops to **`F(1/2) = 0.1887` per frame (`~0.377` total)**! (`G(1/2) = 0.3476` adaptive.)
-   - Replicated in [`astra_audit/replicate_golden_thompson_haar.py`](astra_audit/replicate_golden_thompson_haar.py) and **73 kernel-checked Lean 4 theorems** in [`ws8_bulletproof/05_lean4_golden_thompson/lean_gt/`](ws8_bulletproof/05_lean4_golden_thompson/lean_gt/) (`0 sorry, 0 axiom, 0 admit`).
+### 1. The ceiling for random slicings
 
-2. **Real Physics Dualities & Locality**
-   - **Spins vs. Domain Walls:** Continuous ceiling tightened to **`≤ 1.80327`**.
-   - **Quantum Fourier Transform:** Strictly `< 2` for all `n ≥ 4`.
-   - **Position vs. Momentum (Fermions):** Physical Gaussian states strictly capped below **`1.81966`** (exotic empty+full cat hits `2`).
-   - **Graph-State Loophole Closed:** Most graph-state slicings destroy locality; local path-CZ star evolution collapses to **`≤ 1/(n−1)`**; trivial discrete origin shifts allow `2`.
+For Haar-random `U`, with overwhelming probability and for every state at once, the sum is at most `1 + O(log n / n)`. This includes mixed states and any choice of measurement on the system. It extends to qudits and to very deep random local circuits.
 
-3. **Exact 4-Qubit Universal Clifford `(3,3)` Classification**
-   - Exhaustive enumeration of all **`6,092,800`** weighted first-marked symplectic decompositions of `𝔽₂⁸` (9 canonical `Sp(2,𝔽₂)⁴ × S₄` representative keys, `5.49s` runtime):
-     - Minimum compatible unsigned GHZ Lagrangians: **`6`**
-     - Counterexamples: **`0`**
-   - Replicated in [`astra_audit/replicate_n4_exhaustive_clifford.py`](astra_audit/replicate_n4_exhaustive_clifford.py).
-   - Exclusivity snaps on at **`n = 5`** (e.g. verified `seed 60090`: exact Pauli-check optimum **`6 < 7`**).
+| Qubits | Projective measurements | Any measurement (POVM) |
+|---:|---:|---:|
+| 20 | ≤ 1.620 | ≤ 1.667 |
+| 50 | ≤ 1.271 | ≤ 1.289 |
+| 100 | ≤ 1.146 | ≤ 1.155 |
+| 200 | ≤ 1.078 | ≤ 1.083 |
 
-3. **Exact Clifford, Graph-State & Non-Clifford Theory**
-   - **Universal Graph-State Non-Exclusivity:** Every `U = C U_G D` (any graph `G`, including `Kₙ`, and any local `C, D`) attains `(m,m)` for all `n` (under positive-entropy `R₀⁺`).
-   - **Isotropic Intersection Bound:** `R₀⁽¹⁾ + R₀⁽²⁾ ≤ n + κ(U)` for stabilizer states; **random Clifford One-World** `(k₁ + k₂)/m ≤ 1 + O(1/√n) → 1` for **all pure states** with Pauli-axis checks.
-   - **Universal Dual-Ising Ceiling** (`C₀' = 2(9 + 4√2) ≈ 29.3137`), **Window-Packing Ceiling**, and **Multi-Frame (`K ≥ 3`) Ceilings**.
+Two equally clear worlds do much worse: with projective measurements, the best equal split tends to about `0.19 + 0.19` as `n` grows.
 
-4. **Dynamical Preferred-Space Selection**
-   - Exact 2-design suppression: for any fixed pure state `|ψ⟩` and Haar or uniform Clifford `U`, `E_U[c₂(ψ)] ≤ 15 / (ln 2 · (2ⁿ + 1)) ≈ 21.6404 · 2⁻ⁿ`.
-   - Under `H_star = J Z₀ Σ Zⱼ` from `|+⟩⊗ⁿ`, the preferred frame hits peak `1.000` and exact period average `2 − 1/ln 2 ≈ 0.557305`, while forward anchored domain-wall `U_dw` gives `c₂^dw(t) ≡ 0`.
+### 2. It is about random slicings, not all of them
 
----
+Some structured slicings still allow the full `2` at every size. Every graph-state slicing does.
 
-## Repository Layout
+### 3. Small systems
 
-```text
-.
-├── README.md
-├── docs/
-│   ├── OPTION_A_MASTER_SYNTHESIS.md   # Canonical bug-fixed 19-theorem sheet (Post-Astra Audit)
-│   ├── OPTION_A_GDOC_EXPORT.md        # X thread + plain-English guide + full research pack
-│   └── PRIOR_ART_ASSESSMENT.md        # Initial arXiv/web survey & novelty scorecard
-├── lean_option_a/                     # Pure Lean 4.20.0 project (0 sorry, 0 axiom, 0 warnings)
-│   ├── OptionA/DomainWallAndGraph.lean
-│   ├── OptionA/SymplecticBounds.lean
-│   └── OptionA/CounterexamplesAndAlgebra.lean
-├── astra_audit/                       # Independent Astra audit + standalone replications
-│   ├── ASTRA_VERIFICATION_REPORT.md
-│   ├── replicate_golden_thompson_haar.py
-│   └── replicate_n4_exhaustive_clifford.py
-├── ws6_universal_exclusivity/         # Clifford orbit theory, non-Clifford bounds & computational lab
-└── ws7_landmark_targets/              # One-world theorem, preferred-space selection & referee audit
-```
+- **4 qubits:** every one of the `6,092,800` Clifford decompositions lets both slicings be perfectly clear.
+- **5 qubits:** some Clifford slicings do not. An explicit example is included.
 
----
+### 4. Slicings from physics
 
-## Reproduce Locally
+| Slicing | Largest c₁ + c₂ |
+|---|---|
+| Spins vs. domain walls | at most 1.804 in the large-`n` limit |
+| Quantum Fourier transform | below 2 for every `n ≥ 4` |
+| Position vs. momentum, Gaussian fermion states | below 2 for every `n ≥ 5`, at most 1.820 in the large-`n` limit |
 
-### 1. Lean 4.20.0 Algebraic Core
+Without the Gaussian restriction, the fermion case reaches 2 at every size.
+
+## Where to read
+
+| Start here | What it is |
+|---|---|
+| [Theorem sheet](docs/OPTION_A_MASTER_SYNTHESIS.md) | Every statement in one place |
+| [Proofs](docs/PROOFS.md) | The main proof, the 4-qubit result and other full arguments |
+| [Prior art](docs/PRIOR_ART_ASSESSMENT.md) | Closest existing papers |
+
+| Topic reports | |
+|---|---|
+| [Sharp ceiling: mixed states, POVMs, qudits, circuits](ws8_bulletproof/03_golden_thompson_upgrade/REPORT.md) | [Equal split and full trade-off curve](ws8_bulletproof/02_pareto_frontier/REPORT.md) |
+| [Domain walls, Fourier transform, fermions](ws8_bulletproof/01_physical_dualities/REPORT.md) | [Locality and circuit depth](ws8_bulletproof/04_local_hamiltonian_qrf/REPORT.md) |
+| [Clifford and graph-state slicings](ws6_universal_exclusivity/MASTER_SYNTHESIS_WS6.md) | [One-world theorem and dynamics](ws7_landmark_targets/MASTER_SYNTHESIS_WS7.md) |
+
+## Run the checks
+
+**Lean 4.20.0** (no Mathlib, no `sorry`, no added axioms):
+
 ```sh
-cd lean_option_a
-lake build
+(cd ws8_bulletproof/05_lean4_golden_thompson/lean_gt && lake build)   # logic of the main proof, 73 theorems
+(cd lean_option_a && lake build)                                      # algebra, counting and counterexamples
 ```
 
-### 2. Standalone Python Replications (assertions enabled)
+The main-proof project checks the chain of reasoning. It takes standard results, such as the Golden–Thompson inequality and the Haar tail bound, as assumptions. [Details](ws8_bulletproof/05_lean4_golden_thompson/REPORT.md).
+
+**Python 3** (needs NumPy and SciPy):
+
 ```sh
-python3 -B astra_audit/replicate_golden_thompson_haar.py
-python3 -B astra_audit/replicate_n4_exhaustive_clifford.py
+python3 -B replications/replicate_golden_thompson_haar.py
+python3 -B replications/replicate_n4_exhaustive_clifford.py
 ```
 
----
+## Status
 
-## Closest Prior Art
-- Carroll & Singh (2021), *Quantum Mereology: Factorizing Hilbert Space into Subsystems with Quasi-Classical Dynamics*
-- Zanardi, Dallas, Andreadakis & Lloyd, *Operational Quantum Mereology and Minimal Scrambling*
-- Loizeau & Sels, *Quantum Mereology and Subsystems from the Spectrum*
-- Brandão, Piani & Horodecki (2015), *Generic emergence of classical features in quantum Darwinism*, Nature Communications 6, 7908 (`arXiv:1310.8640`)
-
-See [`docs/PRIOR_ART_ASSESSMENT.md`](docs/PRIOR_ART_ASSESSMENT.md) for the full comparison.
+This is AI-assisted research. The proofs have not yet been checked by an independent human reviewer or peer reviewed. If you find a mistake, please open an issue.

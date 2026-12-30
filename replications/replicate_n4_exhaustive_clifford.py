@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Standalone replication of Astra's exhaustive computer-assisted proof of the
+Standalone replication of the exhaustive computer-assisted proof of the
 4-qubit Universal Clifford (3,3) Conjecture:
 
     Every 4-qubit Clifford U in C_4 admits a balanced simultaneous Pauli-axis

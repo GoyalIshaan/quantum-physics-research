@@ -1,8 +1,8 @@
 # Universal Factorization Exclusivity for Arbitrary $U \in U(2^n)$
 
-**Explorer 2 (`nonclifford_and_general_U`) — Findings Report**
-**Workspace:** `/Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws6_universal_exclusivity/nonclifford_and_general_U/`
-**Verification script:** [verify_universal_exclusivity.py](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws6_universal_exclusivity/nonclifford_and_general_U/verify_universal_exclusivity.py)
+> The [theorem sheet](../../docs/OPTION_A_MASTER_SYNTHESIS.md) has the corrected final statements. Where this page differs, the sheet is right.
+
+**Verification script:** [verify_universal_exclusivity.py](verify_universal_exclusivity.py)
 
 ---
 
@@ -127,7 +127,7 @@ For Paper 4's anchored domain wall $U_{\mathrm{wall}}$, the raw Dual-Ising param
 
 ## 4. Numerical Verification Results [**NUMERICAL**]
 
-All assertions in [verify_universal_exclusivity.py](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws6_universal_exclusivity/nonclifford_and_general_U/verify_universal_exclusivity.py) passed (`python3 -B`, exit code 0). Closed-form two-qubit Pauli correlation tensors were verified against full Kronecker products to `5.55e-17`.
+All assertions in [verify_universal_exclusivity.py](verify_universal_exclusivity.py) passed (`python3 -B`, exit code 0). Closed-form two-qubit Pauli correlation tensors were verified against full Kronecker products to `5.55e-17`.
 
 - **Paper 4 exact witness** (`n=4`, `XZXZ`, phase $i$): $c_1 = 1.000000$, $c_2 = 1.000000$, sum $= 2.000000$.
 - **Non-Clifford GHZ-preserving counterexample** (`n=4`, Haar on $\mathcal{S}^\perp$): $c_1 = 1.000000$, $c_2 = 1.000000$, sum $= 2.000000$.

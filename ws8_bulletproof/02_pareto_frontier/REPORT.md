@@ -1,12 +1,10 @@
 # The two-frame Pareto frontier
 
-Workstream 8 · Worker 2 · 30 December 2026
-
 **Answer.** Two half-clear worlds are asymptotically impossible for both ensembles. The limiting symmetric Holevo optimum is **0.1887218755 bits for Haar** and **0.3475898814 bits for uniform Cliffords**. For **exact Pauli checks** on uniform Cliffords the limiting symmetric fraction is **zero**. These are three different optimization problems. At the sizes tested the optima can be much larger.
 
 ## PROVED — statements and scope
 
-Here “proved” means a mathematical argument given below, pending independent review. No optimization output is used as a proof. All logarithms in entropies are base two. Put $m=n-1$, $D=2^n$, $\rho^{(1)}=\rho$, $\rho^{(2)}=U\rho U^\dagger$. Use the audited raw score, with no entropy floor or division by sender entropy,
+Here “proved” means a mathematical argument given below, pending independent review. No optimization output is used as a proof. All logarithms in entropies are base two. Put $m=n-1$, $D=2^n$, $\rho^{(1)}=\rho$, $\rho^{(2)}=U\rho U^\dagger$. Use the raw score, with no entropy floor or division by sender entropy,
 
 $$
 c_l=\frac1m\sum_{j=1}^m C(\rho^{(l)}_{0j}),\qquad
@@ -219,7 +217,7 @@ $$
 \Pr(\gamma>2a)\le 9^{2(r+s)}e^{-(D-1)a^2},\quad 0<a<1.
 $$
 
-With $a^2=8(r+s)/D$ this gives the upper scale $O(\sqrt{(r+s)/D})$ when $r+s=o(D)$. Projection of one fixed vector onto the larger random subspace has squared norm a ratio of a sum of $\max(r,s)$ mean-one exponentials to their total over $D$. This gives a matching order lower bound with high probability when the larger rank diverges. Thus the half-lock overlap is of order $2^{-n/4}$, with no claim about an edge constant.
+With $a^2=8(r+s)/D$ this gives the upper scale $O_{\mathbb P}(\sqrt{(r+s)/D})$ when $r+s=o(D)$. For bounded ranks this is a statement in probability only: no fixed constant gives probability tending to one. Projection of one fixed vector onto the larger random subspace has squared norm a ratio of a sum of $\max(r,s)$ mean-one exponentials to their total over $D$. This gives a matching order lower bound with high probability when the larger rank diverges. Thus the half-lock overlap is of order $2^{-n/4}$, with no claim about an edge constant.
 
 Subsets and signs cost $\exp(O(n))$. Cover each local $U(2)$ in operator norm at mesh $2^{-n}$ with at most $(1+2^{n+1})^8$ centers by volumetric packing in the real matrix space. Tensor products change by at most $n2^{-n}$ per frame by telescoping. The total log cost $O(n^2)$ is negligible compared with $r+s$ at fixed positive fractions strictly below one. For bounded ranks one can instead use $a^2=C(r+s+n^2)/D$ with a sufficiently large constant. Uniformly, two extensive locks have $\gamma=o(1)$ and their simultaneous projection probabilities sum to at most $1+\gamma$. No vector is close to both.
 
@@ -247,7 +245,7 @@ The axes are attained by a stabilizer GHZ on the sender and any desired positive
 ## DISPROVED — proposed shortcuts and the half-and-half claim
 
 1. The normalized sum bound by itself allows $(1/2,1/2)$. Its attainability is disproved by the sharper frontiers, even allowing mixed states. Partial locking also fails by §6.
-2. **A larger inverse temperature in the direct trace argument cannot supply the missing improvement.** Put $\sigma_{ja}$ equal to the regularized conditionals in the audit, $K_j=\sum_a P_{ja}\otimes\ln\sigma_{ja}$. The local partial trace of $e^{\beta K_j}$ has eigenvalues $z_{ja}=\operatorname{Tr}\sigma_{ja}^{\beta}$. Golden–Thompson induction gives $\operatorname{Tr}e^{\beta K}\le2\prod_j\max_a z_{ja}$. Strict shrinkage is real when both outcomes are mixed. But the expectation is multiplied by $\beta$ too.
+2. **A larger inverse temperature in the direct trace argument cannot supply the missing improvement.** Put $\sigma_{ja}$ equal to the regularized conditionals in [PROOFS.md](../../docs/PROOFS.md#1-the-sharp-ceiling-for-random-slicings), $K_j=\sum_a P_{ja}\otimes\ln\sigma_{ja}$. The local partial trace of $e^{\beta K_j}$ has eigenvalues $z_{ja}=\operatorname{Tr}\sigma_{ja}^{\beta}$. Golden–Thompson induction gives $\operatorname{Tr}e^{\beta K}\le2\prod_j\max_a z_{ja}$. Strict shrinkage is real when both outcomes are mixed. But the expectation is multiplied by $\beta$ too.
 
    In natural units put $\tau_{ja}=\sigma_{ja}^\beta/z_{ja}$. The per-site cost after moving the expectation to the trace-bound side is exactly
 
@@ -317,14 +315,14 @@ For each draw the search enumerates the first list, filters possible second axes
 | 7 | 3 | 4 × 19, 5 × 12, 6 × 1 | 32/32 |
 | 8 | 4 | 4 × 2, 5 × 30 | 32/32 |
 
-[checks.csv](checks.csv) saves all sampled bases. The $n=4$ outcomes agree with the supplied exhaustive audit. Every tested instance meets the threshold, even though §7 rules it out asymptotically. The logarithmic bound is deliberately loose at these sizes. [cliff_demo.csv](cliff_demo.csv) separately records continuous fixed-axis scores of the biased mixture and both fixed GHZ constructions for four dense examples per size through $n=9$. The biased construction sacrifices a parity site and has finite-size fluctuations. None of the Pauli counts were used as continuous-score upper bounds.
+[checks.csv](checks.csv) saves all sampled bases. The $n=4$ outcomes agree with the exhaustive enumeration. Every tested instance meets the threshold, even though §7 rules it out asymptotically. The logarithmic bound is deliberately loose at these sizes. [cliff_demo.csv](cliff_demo.csv) separately records continuous fixed-axis scores of the biased mixture and both fixed GHZ constructions for four dense examples per size through $n=9$. The biased construction sacrifices a parity site and has finite-size fluctuations. None of the Pauli counts were used as continuous-score upper bounds.
 
 ## CONJECTURED / open
 
 - No conjecture about the limiting midpoint is needed if the proofs above withstand independent review.
 - A matching logarithmic lower bound for the typical smaller exact Pauli count was not established. Its true sublinear scale remains open here.
 - The global finite-$n$ Holevo optima, whether a mixed state can improve the finite symmetric optimum, and the sharp rate of convergence to the two limiting curves remain open here. In particular there is no extrapolated crossover size.
-- These are new derivations within this workstream. They have not had independent human or formal proof verification. No priority claim or literature survey is made.
+- These are new derivations. They have not had independent human or formal proof verification. No priority claim or literature survey is made.
 
 ## Reproduction
 

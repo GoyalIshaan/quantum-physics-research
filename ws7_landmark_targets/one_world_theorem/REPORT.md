@@ -1,8 +1,8 @@
 # Landmark 1: The "At Most One Objective World" Theorem
 
-**Explorer:** `one_world_theorem`  
-**Workspace:** `/Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/one_world_theorem/`  
-**Baselines:** [nonclifford_and_general_U/REPORT.md](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws6_universal_exclusivity/nonclifford_and_general_U/REPORT.md) and [clifford_orbit_theory/REPORT.md](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws6_universal_exclusivity/clifford_orbit_theory/REPORT.md)
+> The [theorem sheet](../../docs/OPTION_A_MASTER_SYNTHESIS.md) has the corrected final statements. Where this page differs, the sheet is right.
+
+**Baselines:** [nonclifford_and_general_U/REPORT.md](../../ws6_universal_exclusivity/nonclifford_and_general_U/REPORT.md) and [clifford_orbit_theory/REPORT.md](../../ws6_universal_exclusivity/clifford_orbit_theory/REPORT.md)
 
 ---
 
@@ -42,7 +42,7 @@ Canceling one factor of $\prod_{i=0}^{k-1} (2^{k-i}-1)$ yields the exact product
 
 **Remark (Why $O(\sqrt{n})$, not $O(1)$):** The first moment crosses $1$ at $k \approx \sqrt{2\log_2(9)\, n} = \sqrt{4\log_2(3)\, n} \approx 2.5179\sqrt{n}$. Thus the naive expectation cannot prove $\kappa(U) = O(1)$, though it already suffices for $(n+\kappa(U))/m \to 1$.
 
-**Exact numerical table** ([check_clifford_kappa_bound.py](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/one_world_theorem/check_clifford_kappa_bound.py)):
+**Exact numerical table** ([check_clifford_kappa_bound.py](check_clifford_kappa_bound.py)):
 
 | $n$ | $m$ | $k^*$ (UB $< 1$) | $k^*$ (UB $< 2^{-n}$) | $(n+k^*)/m$ | $\sqrt{2\log_2(9)\, n}$ | $\log_2\mathrm{UB}(k^*)$ |
 |---:|---:|---:|---:|---:|---:|---:|
@@ -73,7 +73,7 @@ Let $U \in \mathcal{C}_n$ ($n = m+1$) and fix any $A, B \in \{X, Y, Z\}^n$. Defi
 
 A vector $x \in \mathbb{F}_2^m$ lies in $\ker(G^T)$ iff $\sum_{i=1}^m x_i U(A_0 A_i)U^\dagger \in L_2^\perp$. Since $\{U(A_0 A_i)U^\dagger\}_{i=1}^m$ is a basis of $L_1'$, $\dim\ker(G^T) = \dim(L_1' \cap L_2^\perp) \le \kappa(U) + 1$, so $\operatorname{rank}_{\mathbb{F}_2}(G) \ge m - \kappa(U) - 1$. Applying `ws6` Theorem 5 gives (3), and Theorem 1 gives (4). $\square$
 
-**Verified numerically** ([verify_clifford_rank_extension.py](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/one_world_theorem/verify_clifford_rank_extension.py)): Across **1,000 random $(U, A, B)$ triples** ($n = 4, 5, 6, 7$), the excess $\dim(L_1' \cap L_2^\perp) - \dim(L_1' \cap L_2)$ was `{0: 425, 1: 575}` — always in $\{0, 1\}$, zero violations!
+**Verified numerically** ([verify_clifford_rank_extension.py](verify_clifford_rank_extension.py)): Across **1,000 random $(U, A, B)$ triples** ($n = 4, 5, 6, 7$), the excess $\dim(L_1' \cap L_2^\perp) - \dim(L_1' \cap L_2)$ was `{0: 425, 1: 575}` — always in $\{0, 1\}$, zero violations!
 
 ---
 
@@ -105,14 +105,14 @@ $$\max_{\psi} \bigl[\bar{I}_1(\psi) + \bar{I}_2(\psi)\bigr] \le 1 + \frac{2\log_
 ### Theorem 4 (Sharpened Haar-Random Holevo Ceiling: $1.97985 \longrightarrow 1.3906$) — **PROVED** (modulo standard $I_{\mathrm{acc}} \ge g(\chi)$)
 Let $h(r) := h_2\!\left(\frac{1+r}{2}\right)$ (strictly decreasing on $[0, 1]$), and define the **symmetric pure-state curve**
 $$g(\chi) := 1 - h\!\left(\sqrt{1 - (h^{-1}(\chi))^2}\right), \qquad \chi \in [0, 1].$$
-Then $g$ is strictly increasing and strictly convex on $[0, 1]$ with $g(0)=0, g(1)=1$, and attains the global lower bound $I_{\mathrm{acc}}(A_0 : E_j) \ge g(\chi(A_0 : E_j))$ across all binary qubit ensembles (verified to tolerance $5.0 \times 10^{-6}$ across 12,000 adversarial ensembles in [verify_haar_maassen_uffink.py](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/one_world_theorem/verify_haar_maassen_uffink.py); minimum occurs at symmetric pure states $p = 1/2, |b_1| = |b_2| = 1$).
+Then $g$ is strictly increasing and strictly convex on $[0, 1]$ with $g(0)=0, g(1)=1$, and attains the global lower bound $I_{\mathrm{acc}}(A_0 : E_j) \ge g(\chi(A_0 : E_j))$ across all binary qubit ensembles (verified to tolerance $5.0 \times 10^{-6}$ across 12,000 adversarial ensembles in [verify_haar_maassen_uffink.py](verify_haar_maassen_uffink.py); minimum occurs at symmetric pure states $p = 1/2, |b_1| = |b_2| = 1$).
 
 By Jensen's inequality and Theorem 3, for Haar-random $U \in U(2^n)$ with probability $1 - 2^{-\Omega(n^2)}$,
 $$g\bigl(\bar{\chi}_1(\psi)\bigr) + g\bigl(\bar{\chi}_2(\psi)\bigr) \le \bar{I}_1(\psi) + \bar{I}_2(\psi) \le 1 + \frac{2\log_2 n + O(1)}{m}.$$
 Because $g$ is convex and strictly increasing, $\max\{x_1 + x_2 : g(x_1) + g(x_2) \le 1\} = 2 g^{-1}(1/2) = \mathbf{1.3906}$, yielding
 $$\max_{\psi} \bigl[\bar{\chi}_1(\psi) + \bar{\chi}_2(\psi)\bigr] \le \mathbf{1.3906} + O\!\left(\frac{\log n}{n}\right) \qquad \text{w.p. } 1 - 2^{-\Omega(n^2)}.$$
 
-**Finite-$n$ comparison vs. `ws6` Theorem 3** ([verify_haar_maassen_uffink.py](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/one_world_theorem/verify_haar_maassen_uffink.py)):
+**Finite-$n$ comparison vs. `ws6` Theorem 3** ([verify_haar_maassen_uffink.py](verify_haar_maassen_uffink.py)):
 
 | $n$ | $m$ | `ws6` $c_1+c_2$ UB | Thm 3: $\bar{I}_1+\bar{I}_2$ UB | Thm 4: $\bar{\chi}_1+\bar{\chi}_2$ UB |
 |---:|---:|---:|---:|---:|
@@ -124,7 +124,7 @@ $$\max_{\psi} \bigl[\bar{\chi}_1(\psi) + \bar{\chi}_2(\psi)\bigr] \le \mathbf{1.
 | 1000 | 999 | 1.9826 | 1.0220 | **1.4098** |
 | $\infty$ | $\infty$ | 1.97985 | **1.0000** | **1.3906** |
 
-*(Note: in [verify_iacc_chi_bound.py](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/one_world_theorem/verify_iacc_chi_bound.py), the finite-difference second derivative of $g(\chi)$ on a 501-point grid satisfies $\min \Delta^2 g = 3.928 \times 10^{-6} > 0$.)*
+*(Note: in [verify_iacc_chi_bound.py](verify_iacc_chi_bound.py), the finite-difference second derivative of $g(\chi)$ on a 501-point grid satisfies $\min \Delta^2 g = 3.928 \times 10^{-6} > 0$.)*
 
 ---
 
@@ -133,7 +133,7 @@ For any pure state on $n = m + 1$ qubits, any two distinct environment sites $j 
 $$\chi(\hat{u}_j : E_j) + \chi(\hat{u}_k : E_k) \le 1 + \log_2\!\big(1 + |\hat{u}_j \cdot \hat{u}_k|\big).$$
 *Proof.* By the tripartite entropic uncertainty relation with disjoint quantum memories $E_j, E_k$ (Berta–Christandl–Colbeck–Renes–Renner 2010), $H(\hat{u}_j\cdot\boldsymbol\sigma_0 | E_j) + H(\hat{u}_k\cdot\boldsymbol\sigma_0 | E_k) \ge -\log_2\!\big(\frac{1 + |\hat{u}_j\cdot\hat{u}_k|}{2}\big)$. Since $\chi(\hat{u}_j : E_j) = H(\hat{u}_j) - H(\hat{u}_j | E_j) \le 1 - H(\hat{u}_j | E_j)$, adding the two sites yields the inequality. $\square$
 
-Unlike `ws6` Theorem 2 (which becomes vacuous for $\chi_*(j) \le 0.705$), Theorem 5 is nontrivial for **every** pair with $\chi_*(j) + \chi_*(k) > 1$. Verified on 1,000 random 3-qubit pure states in [verify_haar_maassen_uffink.py](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/one_world_theorem/verify_haar_maassen_uffink.py) (min slack $= 0.1063$).
+Unlike `ws6` Theorem 2 (which becomes vacuous for $\chi_*(j) \le 0.705$), Theorem 5 is nontrivial for **every** pair with $\chi_*(j) + \chi_*(k) > 1$. Verified on 1,000 random 3-qubit pure states in [verify_haar_maassen_uffink.py](verify_haar_maassen_uffink.py) (min slack $= 0.1063$).
 
 ---
 
@@ -141,7 +141,7 @@ Unlike `ws6` Theorem 2 (which becomes vacuous for $\chi_*(j) \le 0.705$), Theore
 
 We tested the two most dangerous candidate counterexamples to $\max_\psi (c_1 + c_2) \le 1 + o(1)$ for Haar-random $U \in U(2^n)$ (**DISPROVED** as counterexamples):
 
-1. **GHZ superposition ansatz** $\psi = \sqrt{p}\, g_1 + \sqrt{1-p}\, U^\dagger g_2$ ([verify_haar_maassen_uffink.py](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/one_world_theorem/verify_haar_maassen_uffink.py), exact $\pm X, \pm Y, \pm Z$ axes + 200 Fibonacci points):
+1. **GHZ superposition ansatz** $\psi = \sqrt{p}\, g_1 + \sqrt{1-p}\, U^\dagger g_2$ ([verify_haar_maassen_uffink.py](verify_haar_maassen_uffink.py), exact $\pm X, \pm Y, \pm Z$ axes + 200 Fibonacci points):
    - Analytic prediction for $p \in (0, 1)$ when $\langle g_1 | U^\dagger g_2\rangle \approx 0$: $c_1 \approx 1 - h(p)$, $c_2 \approx 1 - h(1-p)$, whose sum is strictly $< 1$ on $(0, 1)$ by convexity of $1 - h(p)$ (e.g., $0.3774$ at $p = 1/2$).
    - Observed maximum across $p \in [0, 1]$ is always at the endpoint $p \in \{0, 1\}$ (pure GHZ in one frame):
 
@@ -153,10 +153,10 @@ We tested the two most dangerous candidate counterexamples to $\max_\psi (c_1 + 
 | 7 | 6 | 0.04765 | 1.04765 | 1.00 |
 | 8 | 7 | 0.01541 | 1.01984 | 0.00 |
 
-2. **Non-orthogonal pure-branch partial-GHZ superposition** $\ket{\phi(c)} = \frac{1}{\sqrt{2}}(\ket{0}\ket{0}^{\otimes m} + \ket{1}(c\ket{0}+\sqrt{1-c^2}\ket{1})^{\otimes m})$ with $c \in \{0, 0.5, 1/\sqrt{2}\}$ ([explore_haar_one_world.py](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/one_world_theorem/explore_haar_one_world.py)):
+2. **Non-orthogonal pure-branch partial-GHZ superposition** $\ket{\phi(c)} = \frac{1}{\sqrt{2}}(\ket{0}\ket{0}^{\otimes m} + \ket{1}(c\ket{0}+\sqrt{1-c^2}\ket{1})^{\otimes m})$ with $c \in \{0, 0.5, 1/\sqrt{2}\}$ ([explore_haar_one_world.py](explore_haar_one_world.py)):
    - $n=4$: $1.1858$, $n=5$: $1.1116$, $n=6$: $1.0510$, $n=7$: $0.9856$ (again dominated by the $p \in \{0, 1\}$ endpoints, decaying as $O(2^{-n})$).
 
-3. **Unconstrained multi-start optimization** ([explore_haar_one_world.py](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/one_world_theorem/explore_haar_one_world.py), `ws6` baseline):
+3. **Unconstrained multi-start optimization** ([explore_haar_one_world.py](explore_haar_one_world.py), `ws6` baseline):
    - $n = 3$ ($m = 2$): `1.9485`, `1.9288`, `1.9427`
    - $n = 4$ ($m = 3$): `1.5842`, `1.6028`, `1.6913` (`ws6`: `1.81–1.87`)
    - $n = 5$ ($m = 4$): `ws6` best `1.4754` (random-init Nelder-Mead gets trapped near Haar bulk at `0.35`, confirming that high-$c_1+c_2$ states are exponentially rare spikes near the boundary).
@@ -166,8 +166,8 @@ We tested the two most dangerous candidate counterexamples to $\max_\psi (c_1 + 
 ## Verification Scripts
 
 All scripts were run with `python3 -B` with assertions enabled and exited with code 0:
-- [check_clifford_kappa_bound.py](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/one_world_theorem/check_clifford_kappa_bound.py) — Exact Gaussian-binomial / Euler-function union bound for $\kappa(U)$
-- [verify_clifford_rank_extension.py](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/one_world_theorem/verify_clifford_rank_extension.py) — 1,000-trial check of $\dim(L_1'\cap L_2^\perp) \le \dim(L_1'\cap L_2) + 1$
-- [verify_iacc_chi_bound.py](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/one_world_theorem/verify_iacc_chi_bound.py) — Lower envelope $g(\chi)$ convexity & asymmetric pure-state test
-- [verify_haar_maassen_uffink.py](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/one_world_theorem/verify_haar_maassen_uffink.py) — Zero-binning $I_{\mathrm{acc}} \ge g(\chi)$ test, tripartite EUR check, exact GHZ superposition table, finite-$n$ Maassen–Uffink table
-- [explore_haar_one_world.py](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/one_world_theorem/explore_haar_one_world.py) — Bloch-tensor exactness assertion, partial-GHZ tests, multi-start Haar optimization
+- [check_clifford_kappa_bound.py](check_clifford_kappa_bound.py) — Exact Gaussian-binomial / Euler-function union bound for $\kappa(U)$
+- [verify_clifford_rank_extension.py](verify_clifford_rank_extension.py) — 1,000-trial check of $\dim(L_1'\cap L_2^\perp) \le \dim(L_1'\cap L_2) + 1$
+- [verify_iacc_chi_bound.py](verify_iacc_chi_bound.py) — Lower envelope $g(\chi)$ convexity & asymmetric pure-state test
+- [verify_haar_maassen_uffink.py](verify_haar_maassen_uffink.py) — Zero-binning $I_{\mathrm{acc}} \ge g(\chi)$ test, tripartite EUR check, exact GHZ superposition table, finite-$n$ Maassen–Uffink table
+- [explore_haar_one_world.py](explore_haar_one_world.py) — Bloch-tensor exactness assertion, partial-GHZ tests, multi-start Haar optimization

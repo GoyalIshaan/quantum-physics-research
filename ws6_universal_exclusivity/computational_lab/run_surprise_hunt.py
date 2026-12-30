@@ -16,7 +16,7 @@ from scipy.stats import pearsonr, spearmanr
 
 import lab_core as lc
 
-OUT_DIR = "/Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws6_universal_exclusivity/computational_lab"
+OUT_DIR = os.path.dirname(os.path.abspath(__file__))
 
 
 def save_json(name: str, data) -> None:

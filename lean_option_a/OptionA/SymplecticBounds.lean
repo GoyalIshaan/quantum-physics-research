@@ -165,7 +165,7 @@ theorem nPlane_4 : nPlane 4 = 5440 := by decide
 /-- Exact divisibility of the unordered 4-qubit symplectic decomposition product by 3! = 6. -/
 theorem total_n4_divisibility : 6 ∣ (5440 * 336 * 20) := by decide
 
-/-- Exact count of Astra's exhaustive 4-qubit Clifford symplectic decompositions. -/
+/-- Exact count of the exhaustive 4-qubit Clifford symplectic decompositions. -/
 theorem total_n4_decomps : (5440 * 336 * 20) / 6 = 6092800 := by decide
 
 theorem total_n4_decomps_from_nPlane :

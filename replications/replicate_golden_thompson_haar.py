@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Standalone replication & stress test of Astra's Golden-Thompson proof for the
+Standalone replication & stress test of the Golden-Thompson proof for the
 Sharp Haar Holevo "One Objective World" Theorem (WS7-1.4 replacement):
 
     1 <= max_psi (c_1(psi) + c_2(psi)) <= 1 + (2 log2(n) + O(1)) / m

@@ -1,11 +1,10 @@
 # Landmark 3: Dynamical "Preferred Space" Selection Principle
 
-**Track:** `ws7_landmark_targets/preferred_space_selection/`  
-**Bridges:** Paper 3 (*Dual Local Factorizations / Emergent Space*) $\times$ Paper 4 & WS6 (*Factorization Exclusivity / Quantum Darwinism*)  
-**Scripts:** [holevo_utils.py](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/preferred_space_selection/holevo_utils.py) · [exp1_star_and_ising_frames.py](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/preferred_space_selection/exp1_star_and_ising_frames.py) · [exp2_paper3_dual_local.py](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/preferred_space_selection/exp2_paper3_dual_local.py) · [exp3_lightcone_and_scaling.py](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/preferred_space_selection/exp3_lightcone_and_scaling.py)  
-**Data:** [exp1_results.json](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/preferred_space_selection/exp1_results.json) · [exp2_results.json](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/preferred_space_selection/exp2_results.json) · [exp3_results.json](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/preferred_space_selection/exp3_results.json)
+> The [theorem sheet](../../docs/OPTION_A_MASTER_SYNTHESIS.md) has the corrected final statements. Where this page differs, the sheet is right.
 
-> **Honest verification note:** All proofs, exact checks, and numerical experiments were produced by AI agents and verified offline with `python3 -B` (assertions enabled, exit code 0). No human has audited the proofs yet.
+**Bridges:** Paper 3 (*Dual Local Factorizations / Emergent Space*) $\times$ Paper 4 & WS6 (*Factorization Exclusivity / Quantum Darwinism*)  
+**Scripts:** [holevo_utils.py](holevo_utils.py) · [exp1_star_and_ising_frames.py](exp1_star_and_ising_frames.py) · [exp2_paper3_dual_local.py](exp2_paper3_dual_local.py) · [exp3_lightcone_and_scaling.py](exp3_lightcone_and_scaling.py)  
+**Data:** [exp1_results.json](exp1_results.json) · [exp2_results.json](exp2_results.json) · [exp3_results.json](exp3_results.json)
 
 ---
 
@@ -15,7 +14,7 @@
 |---|---|---|
 | **Theorem 1** (Haar & Clifford Exponential Suppression) | **PROVED** | For *any* pure state $\ket{\psi}$ on $n = m+1$ qubits and $U$ drawn from Haar measure on $U(2^n)$ *or* uniformly from the Clifford group $\mathcal{C}_n$, $\mathbb{E}_U[c_2(\psi)] \le \frac{15}{\ln 2\,(2^n+1)} \approx 21.641 \cdot 2^{-n}$. |
 | **Theorem 2** (Dynamical Preferred-Space Separation) | **PROVED** | For the broadcast Hamiltonian $H_{\rm star} = J Z_0 \sum_{j=1}^m Z_j$ from $\ket{+}^{\otimes n}$, Frame 1 attains peak $c_1 = 1$ and exact time average $\overline{c}_1 \approx 0.5573 \ge \tfrac{1}{2}$ for all $n$, while generic Haar/Clifford frames obey $\mathbb{E}_U[\overline{c}_2] \le \frac{15}{\ln 2\,(2^n+1)}$ (exponentially zero!). |
-| **Theorem 3** (Exact Domain-Wall Nulling of $H_{\rm star}$) | **PROVED** | Under Paper 4's anchored domain wall $U_{\rm dw}$, $U_{\rm dw} H_{\rm star} U_{\rm dw}^\dagger = J Z_1 + J \sum_{j=2}^m Z_0 Z_{j-1} Z_j$, forcing $c_2^{\rm dw}(t) \equiv 0$ identically for *all* $t \ge 0$ and *all* $n \ge 2$ starting from $\ket{+}^{\otimes n}$. |
+| **Theorem 3** (Exact Domain-Wall Nulling of $H_{\rm star}$) | **PROVED** | Under Paper 4's anchored domain wall $U_{\rm dw}$, $U_{\rm dw} H_{\rm star} U_{\rm dw}^\dagger = J \sum_{j=1}^m Z_1 \cdots Z_j$, forcing $c_2^{\rm dw}(t) \equiv 0$ identically for *all* $t \ge 0$ and *all* $n \ge 2$ starting from $\ket{+}^{\otimes n}$. |
 | **Haar Concentration Tail (Lévy)** | **PROVED** | For Haar-random $U \in U(2^n)$ and any fixed $\ket{\psi}$, $c_2(\psi) \le \frac{15}{\ln 2(2^n+1)} + \frac{4}{\ln 2}\delta$ with probability $\ge 1 - m\exp\!\bigl(-\frac{2^{n+1}\delta^2}{144\pi^3}\bigr)$. Choosing $\delta = 2^{-n/3}$ gives $c_2(\psi) = O(2^{-n/3})$ with probability $1 - m e^{-\Omega(2^{n/3})}$. |
 | **Paper 3 Dual-Local Dynamics** | **NUMERICAL** | On all three Paper 3 dual-local pairs (*anchored walls*, *mirror CZ / $\alpha=\pi/8$*, *rotated hopping*), 2-locality alone does *not* generate strong dynamical objectivity: both $c_1(t)$ and $c_2(t)$ decay from $n=4$ to $n=6$ even when static $\ket{\mathrm{GHZ}_Z}$ hits $(1,1)$. |
 | **1D Ising vs. Star Broadcast** | **NUMERICAL** | A generic 1D mixed-field Ising chain ($n=6$) is a weak broadcaster even in Frame 1 (`peak=0.210`, `avg=0.137`), contrasting sharply with $H_{\rm star}$ (`peak=1.000`, `avg=0.557`). |
@@ -65,18 +64,18 @@ Let $H_{\rm star} = J Z_0 \sum_{j=1}^m Z_j$ ($J > 0$) evolve the product state $
 
 ### Theorem 3 — Exact Domain-Wall Nulling of $H_{\rm star}$ [**PROVED**]
 Let $U_{\rm dw}$ be Paper 4's anchored domain-wall unitary ($y_0 = x_0$, $y_i = x_{i-1} \oplus x_i$ for $i \ge 1$). Then:
-$$U_{\rm dw} H_{\rm star} U_{\rm dw}^\dagger = J Z_1 + J \sum_{j=2}^m Z_0 Z_{j-1} Z_j.$$
+$$U_{\rm dw} H_{\rm star} U_{\rm dw}^\dagger = J \sum_{j=1}^m Z_1 Z_2 \cdots Z_j.$$
 Starting from $\ket{\psi_0} = \ket{+}^{\otimes n}$ (which is fixed by $U_{\rm dw}$), the Frame 2 objectivity vanishes **identically**:
 $$c_2^{\rm dw}(t) \equiv 0 \qquad \forall t \ge 0,\; \forall n \ge 2.$$
 
-**Proof.** Under $U_{\rm dw}$, $Z_0 \mapsto Z_0$ and $Z_j \mapsto Z_{j-1} Z_j$ for $j \ge 1$. Hence $Z_0 Z_1 \mapsto Z_1$ and $Z_0 Z_j \mapsto Z_0 Z_{j-1} Z_j$ for $j \ge 2$. Since $\mathrm{CNOT}\ket{++} = \ket{++}$, $U_{\rm dw}\ket{+}^{\otimes n} = \ket{+}^{\otimes n}$. The transformed Hamiltonian consists of mutually commuting $Z$-products, each of which acts on $\ket{+}^{\otimes n}$ by attaching local phases. Tracing out all qubits except $\{0, j\}$: for $j=1$, no term couples $0$ and $1$; for $j \ge 2$, the only term touching $0$ and $j$ is $Z_0 Z_{j-1} Z_j$, whose phase averages to zero upon tracing out $j-1$ in the $X$-basis ($\bra{+}Z_{j-1}\ket{+} = 0$). Hence $\rho_{0j}(t) = \rho_0(t) \otimes \rho_j(t)$ for all $j$ and $t$, so $I(0:E_j) = 0$ and $c_2^{\rm dw}(t) = 0$. $\square$
+**Proof.** Inverting the map gives $x_0 \oplus x_j = y_1 \oplus \cdots \oplus y_j$, so $Z_0 Z_j \mapsto Z_1 Z_2 \cdots Z_j$. Qubit $0$ no longer appears in the transformed Hamiltonian. Since $\mathrm{CNOT}\ket{++} = \ket{++}$, $U_{\rm dw}\ket{+}^{\otimes n} = \ket{+}^{\otimes n}$. Qubit $0$ therefore stays in $\ket{+}$ and in a product with the rest, so $\rho_{0j}(t) = \rho_0 \otimes \rho_j(t)$ for all $j$ and $t$. Hence $I(0:E_j) = 0$ and $c_2^{\rm dw}(t) = 0$. The reverse map gives a different Hamiltonian, $J Z_1 + J \sum_{j=2}^m Z_0 Z_{j-1} Z_j$, for which this fails. $\square$
 
 ---
 
 ## 2. Numerical Verification Tables
 
 ### Table 1 — Star Broadcast Plateau ($Jt = \pi/4$, $c_1 = 1.000$) Across Frames [**NUMERICAL**]
-From [exp1_results.json](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/preferred_space_selection/exp1_results.json):
+From [exp1_results.json](exp1_results.json):
 
 | $n$ | $c_1$ | Haar mean | Clifford mean | Proved bound $\frac{15}{\ln 2(2^n+1)}$ | Page $2-S$ | BW $D=1$ | BW $D=2$ | BW $D=3$ | $U_{\rm dw}$ ($Y$/$Z$) | $U_{\rm star}, U_{\rm path}, U_{K_n}$ on $\mathrm{GHZ}_Z$ |
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -104,7 +103,7 @@ Every empirical Haar mean drops by almost exactly $2\times$ per added qubit and 
 
 ## 3. Paper 3 Dual-Local Factorizations: When *Both* Frames Have 2-Local Laws [**NUMERICAL**]
 
-From [exp2_results.json](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/preferred_space_selection/exp2_results.json), evolving $e^{-i H_1 t}\ket{\psi_0}$ ($t \in [0, 10]$) for all three exact dual-local pairs in Paper 3 Proposition 1:
+From [exp2_results.json](exp2_results.json), evolving $e^{-i H_1 t}\ket{\psi_0}$ ($t \in [0, 10]$) for all three exact dual-local pairs in Paper 3 Proposition 1:
 
 | Pair ($n=6$) | Ground state `(c1, c2)` | $\ket{+}^{\otimes 6}$ peak `sum (c1,c2)` | Best random product peak `sum (c1,c2)` | Static $\ket{\mathrm{GHZ}_Z}$ `(c1,c2)` |
 |---|---|---|---|---|
@@ -123,7 +122,7 @@ At $n=4$ the same qualitative pattern holds with higher finite-size peaks (`anch
 
 ## 4. Finite-Time / Continuous Deformation & Brickwork Light-Cone [**NUMERICAL**]
 
-From [exp3_results.json](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws7_landmark_targets/preferred_space_selection/exp3_results.json):
+From [exp3_results.json](exp3_results.json):
 
 1. **Paper 3 Mirror rotation $U_\alpha$ ($n=6$):**
    - On `GHZ_Z`: $c_2(\alpha) \equiv 1.0000$ for all $\alpha \in [0, \pi/2]$ (since $Z_i Z_{\bar{i}}$ commutes with the $Z$-basis GHZ stabilizers).

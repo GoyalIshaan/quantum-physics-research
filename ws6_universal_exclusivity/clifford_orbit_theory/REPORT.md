@@ -1,7 +1,6 @@
 # Clifford Orbit Theory for Universal Factorization Exclusivity
 
-Workspace: [`clifford_orbit_theory`](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws6_universal_exclusivity/clifford_orbit_theory)  
-Reference baseline: [manuscript.tex](file:///Users/ishaankundesu/Documents/quantum-physics-research/physics-research-portfolio/paper4_objectivity_exclusivity/paper/manuscript.tex) (Lines 75–275, Theorems 1–4)
+> The [theorem sheet](../../docs/OPTION_A_MASTER_SYNTHESIS.md) has the corrected final statements. Where this page differs, the sheet is right.
 
 ---
 
@@ -45,7 +44,7 @@ Let $U \in \mathcal{C}_n$ ($n = m+1 \ge 2$). A pure state $\psi$ is a Pauli-axis
 
 **Corollary 1.1 — PROVED:** Any Clifford admitting a Type I or Type II witness satisfies $U\mathcal{G} \cap \mathcal{G} \neq \emptyset$, so $d(U) = 0$.
 
-**Anchored domain wall check ([`explore_mm.py`](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws6_universal_exclusivity/clifford_orbit_theory/explore_mm.py)):**
+**Anchored domain wall check ([`explore_mm.py`](explore_mm.py)):**
 - $n=3$: Type II `XXZ -> XZX`
 - $n=4$: Type II `XXYZ -> XZXY` (also Paper 4's `XZXZ` with phase $i$)
 - $n=5, 6$: **No** Type I or Type II witness (consistent with Paper 4 Theorem 3).
@@ -61,7 +60,7 @@ Let $U \in \mathcal{C}_n$ ($n = m+1 \ge 2$). A pure state $\psi$ is a Pauli-axis
 
 *Proof.* $U_G$ is diagonal in the $Z$-basis, mapping $\ket{0^n}\mapsto\ket{0^n}$ and $\ket{1^n}\mapsto (-1)^{|E|}\ket{1^n}$. Thus $\psi = D^\dagger(\sqrt{p}\ket{0^n} + e^{i\phi}\sqrt{1-p}\ket{1^n})$ maps to $C(\sqrt{p}\ket{0^n} + (-1)^{|E|}e^{i\phi}\sqrt{1-p}\ket{1^n})$. $\square$
 
-*Verified numerically:* 75/75 random graphs across $n=5,6,7$ in [`verify_theorems.py`](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws6_universal_exclusivity/clifford_orbit_theory/verify_theorems.py).
+*Verified numerically:* 75/75 random graphs across $n=5,6,7$ in [`verify_theorems.py`](verify_theorems.py).
 
 #### (b) Binary Linear Maps / CNOT Circuits $U_M\ket{x} = \ket{Mx}$, $M \in \mathrm{GL}(n,\mathbb{F}_2)$ — **PROVED**
 Recall $U_M X(a) U_M^\dagger = X(Ma)$ and $U_M Z(b) U_M^\dagger = Z(M^{-T} b)$.
@@ -72,7 +71,7 @@ Recall $U_M X(a) U_M^\dagger = X(Ma)$ and $U_M Z(b) U_M^\dagger = Z(M^{-T} b)$.
 
 *Proof.* $\mathcal{S}(X^{\otimes n}) = \{X(a) : \mathbf{1}^T a = 0\}$. It is preserved by $a \mapsto Ma$ iff $\mathbf{1}^T M a = 0$ whenever $\mathbf{1}^T a = 0$, i.e., $M^T\mathbf{1} = \mathbf{1}$. Similarly for $Z$ with $M^{-T}$: $M^{-1}\mathbf{1} = \mathbf{1} \iff M\mathbf{1} = \mathbf{1}$. $\square$
 
-*Special families verified ([`sweep_mm.py`](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws6_universal_exclusivity/clifford_orbit_theory/sweep_mm.py), [`verify_theorems.py`](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws6_universal_exclusivity/clifford_orbit_theory/verify_theorems.py)):*
+*Special families verified ([`sweep_mm.py`](sweep_mm.py), [`verify_theorems.py`](verify_theorems.py)):*
 - **Complement map $M = J - I$ (even $n$):** All columns have weight $n-1$ (odd), so Type I holds for all even $n \ge 2$ (**PROVED**).
 - **Fan-out from sender 0 ($y_0 = x_0, y_i = x_i \oplus x_0$):** Attains $(m, m)$ for **all** $n \ge 3$ (**PROVED**):
   - Odd $n$: Type I with $A = B = X^{\otimes n}$ (all column weights odd: $n$ and $1$).
@@ -86,7 +85,7 @@ Recall $U_M X(a) U_M^\dagger = X(Ma)$ and $U_M Z(b) U_M^\dagger = Z(M^{-T} b)$.
 - *"Every column having even weight is needed to forbid $(m,m)$."* Counterexample: `anchored_wall` has column weights $2,\dots,2,1$ (not all even), yet forbids $(m,m)$ for all $n \ge 5$; meanwhile `fan_out_0` (even $n$) has column 0 weight $n$ (even), yet admits Type II.
 
 #### (c) General Cliffords $U \in \mathcal{C}_n$ and 2-Layer Graph Circuits — **NUMERICAL**
-From [`sweep_mm.py`](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws6_universal_exclusivity/clifford_orbit_theory/sweep_mm.py) and [`verify_theorems.py`](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws6_universal_exclusivity/clifford_orbit_theory/verify_theorems.py):
+From [`sweep_mm.py`](sweep_mm.py) and [`verify_theorems.py`](verify_theorems.py):
 
 | Class | $n$ | Trials | Type I | Type II only | No Pauli-axis $(m,m)$ |
 |---|---:|---:|---:|---:|---:|
@@ -128,10 +127,10 @@ where $\nu$ is the maximum matching number. For binary linear maps $U_M$ with $A
 
 *Proof.* Commutation requires the $E_1 \times E_2$ block of $G$ to vanish identically, so $(E_1, E_2)$ is an independent set in $\Gamma_{U,A,B}$. By Kőnig's theorem its size is at most $2m - \nu(\Gamma_{U,A,B})$. Furthermore, any nonzero $r\times r$ minor contains a matching of size $r$, so $\operatorname{rank}_{\mathbb{F}_2}(G) \le \nu(\Gamma_{U,A,B})$ (also directly by rank subadditivity: $\operatorname{rank}(G) \le (m-k_1) + (m-k_2)$). $\square$
 
-*Verified numerically:* 20/20 random Cliffords ($n=5$) in [`verify_theorems.py`](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws6_universal_exclusivity/clifford_orbit_theory/verify_theorems.py).
+*Verified numerically:* 20/20 random Cliffords ($n=5$) in [`verify_theorems.py`](verify_theorems.py).
 
 ### Exact Stabilizer Tradeoff $M_{\mathrm{stab}}(U)$ vs. $n + \kappa(U)$ — **NUMERICAL**
-From [`check_kappa.py`](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws6_universal_exclusivity/clifford_orbit_theory/check_kappa.py) and [`test_tradeoff_universal.py`](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws6_universal_exclusivity/clifford_orbit_theory/test_tradeoff_universal.py):
+From [`check_kappa.py`](check_kappa.py) and [`test_tradeoff_universal.py`](test_tradeoff_universal.py):
 - **Anchored domain wall:**
   - $n=3$ ($m=2$): $\kappa=2$, $n+\kappa=5$, exact $M_{\mathrm{stab}} = 4$.
   - $n=4$ ($m=3$): $\kappa=2$, $n+\kappa=6$, exact $M_{\mathrm{stab}} = 6$ (matches Paper 4's $(3,3)$).
@@ -160,14 +159,14 @@ $$\Delta(U) := \min_{1 \le \ell \le b}\; \inf_{g, g' \in \mathcal{G}_{W_\ell}} D
 Then for **every** pure input $\psi$ (without imposing $H_l \ge 1/2$):
 $$c_1 + c_2 < 2 - \frac{b}{m}\min\!\left\{0.065,\; \frac{\Delta(U)^2}{0.72}\right\}.$$
 
-*Proof.* Paper 4's local Holevo stability proof (lines 242–264 of [manuscript.tex](file:///Users/ishaankundesu/Documents/quantum-physics-research/physics-research-portfolio/paper4_objectivity_exclusivity/paper/manuscript.tex)) uses **no** property of $U$ whatsoever. For any window $W_\ell$ with $k_\ell \ge 4$ receivers, if the Frame-$l$ Holevo deficit satisfies $E_l = \sum_{j\in W_\ell\setminus\{0\}}(1-\chi_{*,l}(j)) \le 0.065$, then the exact same inequalities ($\sqrt{k}/(k-0.05) \le 0.507$ and $k/(k-2) \le 2$ hold for **all** $k \ge 4$) produce a balanced window state $g_l \in \mathcal{G}_{W_\ell}$ with $D(\psi_l, g_l) \le 0.6\sqrt{E_l}$. By unitary invariance and the triangle inequality,
+*Proof.* Paper 4's local Holevo stability proof (lines 242–264 of Paper 4's manuscript (not in this repository)) uses **no** property of $U$ whatsoever. For any window $W_\ell$ with $k_\ell \ge 4$ receivers, if the Frame-$l$ Holevo deficit satisfies $E_l = \sum_{j\in W_\ell\setminus\{0\}}(1-\chi_{*,l}(j)) \le 0.065$, then the exact same inequalities ($\sqrt{k}/(k-0.05) \le 0.507$ and $k/(k-2) \le 2$ hold for **all** $k \ge 4$) produce a balanced window state $g_l \in \mathcal{G}_{W_\ell}$ with $D(\psi_l, g_l) \le 0.6\sqrt{E_l}$. By unitary invariance and the triangle inequality,
 $$\Delta(U) \le D(Ug_1, g_2) \le D(g_1, \psi_1) + D(\psi_2, g_2) \le 0.6(\sqrt{E_1} + \sqrt{E_2}) \le \sqrt{0.72(E_1 + E_2)}.$$
 Therefore every window must have $E_1 + E_2 > \min\{0.065, \Delta(U)^2/0.72\}$. Summing over the $b$ disjoint receiver sets $W_\ell \setminus \{0\}$ and dividing by $m$ gives the bound. $\square$
 
-*Consistency check ([`optimize_d.py`](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws6_universal_exclusivity/clifford_orbit_theory/optimize_d.py)):* For Paper 4's anchored domain wall ($w = 5$, $b = \lfloor n/5\rfloor$, $\Delta = 0.2175$), $\Delta^2 / 0.72 = 0.065703 > 0.065$, recovering Paper 4's exact constant $0.065\lfloor n/5\rfloor / m$.
+*Consistency check ([`optimize_d.py`](optimize_d.py)):* For Paper 4's anchored domain wall ($w = 5$, $b = \lfloor n/5\rfloor$, $\Delta = 0.2175$), $\Delta^2 / 0.72 = 0.065703 > 0.065$, recovering Paper 4's exact constant $0.065\lfloor n/5\rfloor / m$.
 
 ### Continuous Orbit Separation $d(U)$ — **NUMERICAL** & **CONJECTURE/OPEN**
-From [`optimize_d.py`](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws6_universal_exclusivity/clifford_orbit_theory/optimize_d.py) (20 random L-BFGS-B restarts):
+From [`optimize_d.py`](optimize_d.py) (20 random L-BFGS-B restarts):
 - Anchored wall $n=4$: $\max |\langle Ug|g'\rangle| = 1.000000$, $d(U) = 0$ (matches Type II witness).
 - Anchored wall $n=5$: $\max |\langle Ug|g'\rangle| = 0.707107 = 1/\sqrt{2}$, $d(U) \le 1/\sqrt{2}$.
 - Anchored wall $n=6$: $\max |\langle Ug|g'\rangle| = 0.707107 = 1/\sqrt{2}$, $d(U) \le 1/\sqrt{2}$.
@@ -181,9 +180,9 @@ From [`optimize_d.py`](file:///Users/ishaankundesu/Documents/quantum-physics-res
 ## Verification Scripts
 
 All scripts were run with `python3 -B` with assertions enabled and exited with code 0:
-- [`explore_mm.py`](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws6_universal_exclusivity/clifford_orbit_theory/explore_mm.py) — Exact Type I / Type II symplectic solver
-- [`sweep_mm.py`](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws6_universal_exclusivity/clifford_orbit_theory/sweep_mm.py) — Sweep across $\mathrm{GL}(n,\mathbb{F}_2)$, 2-layer `CZ-H-CZ`, and random $\mathcal{C}_n$
-- [`check_kappa.py`](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws6_universal_exclusivity/clifford_orbit_theory/check_kappa.py) — Exact $\kappa(U)$ branch-and-bound solver
-- [`test_tradeoff_universal.py`](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws6_universal_exclusivity/clifford_orbit_theory/test_tradeoff_universal.py) — Exact $M_{\mathrm{stab}}(U)$ solver
-- [`optimize_d.py`](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws6_universal_exclusivity/clifford_orbit_theory/optimize_d.py) — Continuous GHZ orbit separation estimator & Theorem 6 check
-- [`verify_theorems.py`](file:///Users/ishaankundesu/Documents/quantum-physics-research/objectivity-exclusivity/ws6_universal_exclusivity/clifford_orbit_theory/verify_theorems.py) — Automated assertion suite for Theorems 2, 3, 5 and $n=4$ probe
+- [`explore_mm.py`](explore_mm.py) — Exact Type I / Type II symplectic solver
+- [`sweep_mm.py`](sweep_mm.py) — Sweep across $\mathrm{GL}(n,\mathbb{F}_2)$, 2-layer `CZ-H-CZ`, and random $\mathcal{C}_n$
+- [`check_kappa.py`](check_kappa.py) — Exact $\kappa(U)$ branch-and-bound solver
+- [`test_tradeoff_universal.py`](test_tradeoff_universal.py) — Exact $M_{\mathrm{stab}}(U)$ solver
+- [`optimize_d.py`](optimize_d.py) — Continuous GHZ orbit separation estimator & Theorem 6 check
+- [`verify_theorems.py`](verify_theorems.py) — Automated assertion suite for Theorems 2, 3, 5 and $n=4$ probe

@@ -1,7 +1,5 @@
 # Structured physical dualities and singleton Holevo records
 
-WS8 worker 1 · 30 December 2026
-
 ## Results at a glance
 
 Write $C(U;s,t)=\max_{\psi}(c_1+c_2)$ for frames $\psi,U\psi$ with sender sites $s,t$. All asymptotic upper bounds below are uniform in the sender pair. They hold for independently optimized axes and hence also for common axes.
@@ -146,7 +144,7 @@ Return to the tail-$Z$ case with two graphs. Each branch now has exactly two ind
 $$
 1-p+p\zeta^2=\zeta(1-q+q\zeta^2),\qquad \zeta=e^{i\pi h/(2L)},
 $$
-where $p,q$ are the second-coordinate probabilities of the normalized even and odd vectors before rotation. Scalar tail amplitudes cancel. The other branch replaces $p,q$ by $1-p,1-q$ by orthogonality in each block. Adding gives $(1+\zeta^2)(1-\zeta)=0$, impossible. If $s\ne0$, equal norms imply $\langle B^2-I\rangle=0$ on each rotated even ray. For its initial Bloch vector $l$ this says $w\cdot R_z(2\theta)l=-s$ on one pair, $+s$ on the other pair, because the initial vectors are opposite. Within either pair the two values are equal. A nonconstant sinusoid takes equal values at endpoints of a fixed nonzero increment only when their midpoint is an extremum. The two different midpoints in $[0,\pi)$ cannot both be extrema. A constant cannot give opposite nonzero values. This completes the exclusion of any input tail $Z$, without hypotheses on the other frame. Apply it to the conjugated inverse problem as well. In particular $W$ must be a graph.
+where $p,q$ are the second-coordinate probabilities of the normalized even and odd vectors before rotation. Scalar tail amplitudes cancel. The other branch replaces $p,q$ by $1-p,1-q$ by orthogonality in each block. Adding gives $(1+\zeta^2)(1-\zeta)=0$, impossible. If $s\ne0$, equal norms imply $\langle B^2-I\rangle=0$ on each rotated even ray. For its initial Bloch vector $l$ this says $w\cdot R_z(2\theta)l=-s$ on one pair, $+s$ on the other pair, because the initial vectors are opposite. Within either pair the two values are equal. A nonconstant sinusoid takes equal values at endpoints of a fixed nonzero increment only when their midpoint is an extremum. The two different midpoints in $0,\pi)$ cannot both be extrema. A constant cannot give opposite nonzero values. This completes the exclusion of any input tail $Z$, without hypotheses on the other frame. Apply it to the conjugated inverse problem as well. In particular $W$ must be a graph.
 
 **Remaining split input.** If $V$ splits, the two blocks have the form $p_b D e$ and $q_b z_b D f$ for fixed nonzero vectors $e,f$ and tail product amplitudes $p_b,q_b$. After a single common phase adjustment, $q_b/p_b$ is real and has alternating signs by Hamming parity, since the two ratios at each tail site are negative real multiples of one another. If $f_0\ne0$, the first row of the graph expresses this adjusted ratio as $A z_b^{-1}+B' z_b$. Its real part is a sinusoid with at most one zero on this arc, inconsistent with the first four signs $+,-,-,+$ up to global sign. If $f_0=0$, the second row gives $A z_b^{-3}+B'z_b^{-1}$. Reality, after subtracting the conjugate and multiplying by $z_b^3$, gives a polynomial of degree at most three in $z_b^2$ with at least four distinct roots. Both coefficients would vanish, impossible.
 
@@ -168,7 +166,7 @@ For sender zero in both frames,
 $$
 M_{\rm Pauli}=\begin{cases}2m&n=3,4,\\ \lfloor3m/2\rfloor+1&n\ge5.\end{cases}
 $$
-Here checks must have positive sender entropy. The upper bound is the **prior WS5a exact-record theorem** in [its report](../../ws5_tradeoff_bound/ws5a_exact_records/REPORT.md), Level 1 for Pauli checks, Level 3 for arbitrary exact axes. I use that theorem as supplied. Here is a condensed adaptation of that Pauli derivation for the long-chain case, with finite enumeration below.
+Here checks must have positive sender entropy. The upper bound is the **prior WS5a exact-record theorem** in [its report (earlier work, not in this repository), Level 1 for Pauli checks, Level 3 for arbitrary exact axes. I use that theorem as supplied. Here is a condensed adaptation of that Pauli derivation for the long-chain case, with finite enumeration below.
 
 Suppose more than the asserted count is achieved. Mark senders and checked sites in lists $I,J$ in input and output respectively. The total number $d$ of holes is at most $(m-3)/2$. For input letters $B_j$ and pulled-back output letters $C_i$, the commutation bits $f_{ji}$ have zero XOR on every marked rectangle, by commutation of the two pairs of checks. The short letters are $X_j=X'_jX'_{j+1}$ and $Z'_i=Z_{i-1}Z_i$ with truncation at the boundaries. The other output letters contain $X$ on every input site strictly to their right, since flipping a wall flips a suffix. Put $k=\max J$, $h=m-k$. Then $f_{0i}=0$ for $i\ge2$ and $f_{jk}=0$ for $j\le k-2$. Thus $f_{ji}=0$ on the common rectangle $j\le k-2,i\ge2$. For $j>i$ the bit equals $s_j t_i$ with $s_j=[B_j\ne X]$, $t_i=[C'_i\ne Z]$, ignoring signs. Use $m\ge7$ below. Write $L=B_0\psi$, $R=C_0\psi$, choosing signs so each marked letter produces its frame's label vector. Neither is a sign times $\psi$. Let $A$ be the positions $j\in[1,m-1]$ with input $j$ and outputs $j,j+1$ marked. Let $D$ be the positions $i$ in that interval with output $i$ and inputs $i-1,i$ marked. Some $j\ge2$ lies in $A$, since each hole spoils at most two candidates and $m-2>2d$. Likewise some $2\le i<r=\max I$ lies in $D$, since $r-2>2(d-m+r)$. There is also a pair $i\in D,j\in A,i<j$. Otherwise, with $a=\max A$, all $D$ positions below $a$ and $A$ positions above $a$ are absent. A hole at $l$ spoils at most two of these $m-2$ requirements (input affects $A_l,D_l,D_{l+1}$ and output affects $D_l,A_{l-1},A_l$).
 
@@ -186,7 +184,7 @@ For attainment use the WS5b product-column construction. A word gives the local 
 
 The raw dual-Ising norm is trapped at two by the vacuum. Instead use the **variance** estimate above on many repeated local configurations. The following proof is asymptotic, without any entropy floor.
 
-**1. Averaged bonds.** In one frame take $N$ disjoint receiver pairs and on each the same Pauli bond $Q_i=P_iP_{i+1}$ ($P=X$ or $Z$). Write $\bar Q=N^{-1}\sum Q_i$. Suppose the two sender-site reductions converge uniformly over the pairs to two limiting reductions, with selected projective deficits $e_B,e_C$. Then
+**1. Averaged bonds.** In one frame take $N$ disjoint receiver pairs and on each the same Pauli bond $Q_i=P_iP_{i+1}$ ($P=X$ or $Z$). Write $\bar Q=N^{-1}\sum Q_i$ and let $N\to\infty$; one fixed bond can violate the conclusion. Suppose the two sender-site reductions converge uniformly over the pairs to two limiting reductions, with selected projective deficits $e_B,e_C$. Then
 $$
 \limsup\operatorname{Var}(\bar Q)\le \tfrac43 K(e_B+e_C).
 $$
@@ -232,7 +230,7 @@ contradicting its selection. Summing $g_j$ charges each deficit at most $11/3$ t
 $$
 \boxed{\limsup_{n\to\infty}\max_{s,t} C(U_{\rm dw};s,t)\le2-\frac{3}{22\ln2}.}
 $$
-For finite $n\ge5$ with sender zero, the prior [WS5b bound](../../ws5_tradeoff_bound/ws5b_continuous_bound/REPORT.md) gives $2-0.065\lfloor n/5\rfloor/m$ as a valid upper bound. Its limiting gap is $0.013$, versus $0.196731\ldots$ here. This proof uses arbitrarily long sublists and gives no useful small-system replacement. Strict finite exclusion of two transfers to all senders by the full-cat equivalence.
+For finite $n\ge5$ with sender zero, the prior WS5b bound (earlier work, not in this repository) gives $2-0.065\lfloor n/5\rfloor/m$ as a valid upper bound. Its limiting gap is $0.013$, versus $0.196731\ldots$ here. This proof uses arbitrarily long sublists and gives no useful small-system replacement. Strict finite exclusion of two transfers to all senders by the full-cat equivalence.
 
 ### Jordan–Wigner and odd/even conventions
 
@@ -307,4 +305,4 @@ python3 -B pauli.py
 * `fermions.py` performs seven starts per parity and class. The even Gaussian chart uses normalized Pfaffians of principal submatrices of a complex antisymmetric pairing matrix (expand the pair-creation exponential and group the signed pairings). The odd chart applies the first Majorana $X_0$. A finite chart need not cover boundary states exactly. Gaussianity is checked by the pure covariance identity in both frames. `fermionsN.npz` uses `G` for Gaussian, `P` for general parity, then parity bit, then `v` or `u`. `strings.py` uses two random starts per pair per step and saves grids and representative witnesses.
 * `verify_physics.py` checks gradients by centered differences, rescoring via direct projection and density-matrix eigenvalues, anticommuting mode convention, exact three-site QFT arithmetic, QFT block identities and exceptional conditions, and witness columns. `verify_bounds.py` stress-tests the entropy inequalities, conditional product estimate, Gaussian covariance and edge bounds, ordered commutation and averaging steps. `pauli.py` uses integer masks and exact span tests. The numerical stress tests do not certify the analytic limit arguments.
 
-Read-only reference stack was the [corrected synthesis](../../OPTION_A_MASTER_SYNTHESIS.md), [Astra audit](../../astra_audit/ASTRA_VERIFICATION_REPORT.md) and [conditional-log replication](../../astra_audit/replicate_golden_thompson_haar.py). No Haar concentration, accessible-information conjecture, or genericity hypothesis enters these structured-map proofs.
+Background: the [theorem sheet](../../docs/OPTION_A_MASTER_SYNTHESIS.md), [proofs](../../docs/PROOFS.md) and [conditional-log replication](../../replications/replicate_golden_thompson_haar.py). No Haar concentration, accessible-information conjecture, or genericity hypothesis enters these structured-map proofs.

@@ -1,4 +1,4 @@
-# WS8 · Worker 4 — Locality, reference frames and circuit depth
+# Locality, reference frames and circuit depth
 
 **Verdict.** A one-dimensional locality requirement rules out most graph changes in a fixed ordering. It cannot establish uniqueness. A path of CZ gates preserves bounded range while permitting perfect records in both descriptions. The same path gives strong dynamical separation for the specified star experiment. For brickwork, the earliest possible failure is depth two for Cliffords and depth one for general two-qubit gates.
 
@@ -15,9 +15,9 @@ Here $d$ denotes site dimension and $D$ denotes depth. Each $\chi_j\le H_0=S(\rh
 $$
  \sqrt p\,\bigotimes_i |a_i\rangle +e^{i\phi}\sqrt{1-p}\,\bigotimes_i |a_i^\perp\rangle,\qquad 0<p<1.
 $$
-We use [WS5a, setting and reduction](../../ws5_tradeoff_bound/ws5a_exact_records/REPORT.md). Briefly, recovery at equality for the two pure environment rays would make every other site uninformative if those rays were nonorthogonal. With orthogonal rays the site perfectly distinguishes them and hence gives a parity check. Two checks on different receivers require parallel sender axes by their commutator. The common checks give the displayed form. Conversely reading either column gives $h_2(p)$ bits. In particular, failure of balanced compatibility implies a strict finite-size score gap by compactness and continuity, including zero-probability outcomes. This supplies no numerical gap by itself.
+We use WS5a, setting and reduction (earlier work, not in this repository). Briefly, recovery at equality for the two pure environment rays would make every other site uninformative if those rays were nonorthogonal. With orthogonal rays the site perfectly distinguishes them and hence gives a parity check. Two checks on different receivers require parallel sender axes by their commutator. The common checks give the displayed form. Conversely reading either column gives $h_2(p)$ bits. In particular, failure of balanced compatibility implies a strict finite-size score gap by compactness and continuity, including zero-probability outcomes. This supplies no numerical gap by itself.
 
-The analytic derivations below use this reduction. Exact finite enumeration is identified separately. Floating-point tests check implementations and examples. They cannot prove an all-size statement. The project bounds quoted from WS5 and the [Astra audit](../../astra_audit/ASTRA_VERIFICATION_REPORT.md) are dependencies, not fresh independent proofs of those bounds.
+The analytic derivations below use this reduction. Exact finite enumeration is identified separately. Floating-point tests check implementations and examples. They cannot prove an all-size statement. The project bounds quoted from WS5 and the [proofs page](../../docs/PROOFS.md) are dependencies, not fresh independent proofs of those bounds.
 
 ## 1 · PROVED — Locality of graph frames
 
@@ -61,7 +61,7 @@ Every forbidden edge must be absent. For XXZ the upper bound for $\Pr[R\le r]$ i
 
 Choose $H_\star=JZ_0\sum_{j>0}Z_j$ and $|+\rangle^{\otimes n}$ in the original frame. The comparison uses $U_{\rm path}\psi(t)$, including the transformed initial state. This Hamiltonian commutes with the path CZ and is itself long-range. The experiment isolates state dependence and does not establish a result for TFIM dynamics.
 
-Write $C=|\cos 2Jt|,\ S=|\sin 2Jt|,\ h(r)=h_2((1+r)/2)$. In frame one, measuring $Z_0$ gives pure conditional receiver states with overlap $C$. Hence $c_1=h(C)$ by the receiver entropy upper bound, with period average $2-1/\ln 2$ [WS7-3.2 in the audit](../../astra_audit/ASTRA_VERIFICATION_REPORT.md).
+Write $C=|\cos 2Jt|,\ S=|\sin 2Jt|,\ h(r)=h_2((1+r)/2)$. In frame one, measuring $Z_0$ gives pure conditional receiver states with overlap $C$. Hence $c_1=h(C)$ by the receiver entropy upper bound, with period average $2-1/\ln 2$ [WS7-3.2](../../docs/PROOFS.md#7-dynamics-under-the-star-hamiltonian).
 
 **Cluster-frame bound.** For $m\ge4$,
 $$
@@ -106,7 +106,7 @@ A shift by $a_js$ multiplies the corresponding Fourier vector by $\omega^{-a_js^
 
 **What parity explains.** For the binary column convention $y=Mx$, the $X$ labels transform by $M$ and $Z$ labels by $M^{-T}$. Preservation of the all-$X$ even subgroup is equivalent to preserving the kernel of $\mathbf1^T$, i.e. $M^T\mathbf1=\mathbf1$ over $\mathbb F_2$. The all-$Z$ condition is $M\mathbf1=\mathbf1$. For fan-out, the first vector is $(n\bmod2,1,\ldots,1)^T$ and the second is $e_0$. But every $Z_0 X_j$ is fixed. This mixed choice of axes works for both parities. In fact fan-out is a star CZ conjugated by target Hadamards.
 
-For the forward anchored wall $y_0=x_0,\ y_j=x_{j-1}+x_j$, the inverse is the prefix sum. Here $M^T\mathbf1=e_m$ and $M\mathbf1=e_0$. The changes $X_i\mapsto X_iX_{i+1}$ for $i<m$ and $Z_j\mapsto Z_0\cdots Z_j$ produce overlapping bonds and strings. The wall's exclusion requires a separate argument beyond these two failed parity tests. Specifically, [WS5a](../../ws5_tradeoff_bound/ws5a_exact_records/REPORT.md) proves the sharp arbitrary-axis pure-state record bound $K=m+\lfloor m/2\rfloor+1<2m$ for $n\ge5$. [WS5b](../../ws5_tradeoff_bound/ws5b_continuous_bound/REPORT.md) gives
+For the forward anchored wall $y_0=x_0,\ y_j=x_{j-1}+x_j$, the inverse is the prefix sum. Here $M^T\mathbf1=e_m$ and $M\mathbf1=e_0$. The changes $X_i\mapsto X_iX_{i+1}$ for $i<m$ and $Z_j\mapsto Z_0\cdots Z_j$ produce overlapping bonds and strings. The wall's exclusion requires a separate argument beyond these two failed parity tests. Specifically, WS5a (earlier work, not in this repository) proves the sharp arbitrary-axis pure-state record bound $K=m+\lfloor m/2\rfloor+1<2m$ for $n\ge5$. WS5b (earlier work, not in this repository) gives
 $$
  K/m\le \max_\psi(c_1+c_2)<2-0.065\lfloor n/5\rfloor/m\le1.991875 .
 $$
@@ -165,7 +165,7 @@ For $111$, take the canonical unitary
 $$
  U=(CZ_{12}CZ_{34})(H_1H_2H_3)(CZ_{01}CZ_{23}).
 $$
-Use input axes $XYYZX$, and take the equal plus superposition of the two opposite columns, with $X,Y$ eigenvectors $(1,\pm1)/\sqrt2,(1,\pm i)/\sqrt2$ and standard $Z$ basis. Direct multiplication gives only two complementary strings of equal magnitude in output axes $YZYYY$, as checked in the script. This proves sufficiency for the exception. At $n=3,4$ all canonical patterns pass exhaustive Pauli checking (5 and 13 cases respectively). For $n=2$ the single pair lemma for Cliffords suffices. The separate four-qubit audit enumeration also covers *all* depths.
+Use input axes $XYYZX$, and take the equal plus superposition of the two opposite columns, with $X,Y$ eigenvectors $(1,\pm1)/\sqrt2,(1,\pm i)/\sqrt2$ and standard $Z$ basis. Direct multiplication gives only two complementary strings of equal magnitude in output axes $YZYYY$, as checked in the script. This proves sufficiency for the exception. At $n=3,4$ all canonical patterns pass exhaustive Pauli checking (5 and 13 cases respectively). For $n=2$ the single pair lemma for Cliffords suffices. The separate four-qubit enumeration also covers *all* depths.
 
 ### Minimal counterexample and exact frequencies
 
@@ -240,7 +240,7 @@ The earlier $10,9.480,9.040$ used a different gate mixer and sample. The new $n=
 | Depth 3 or any fixed larger depth | Yes | Both behaviors at $n\ge5$ by identity padding | 2 for the class, no general numerical gap here |
 | Polynomial depth | No guarantee, can implement the wall or fan-out | Both behaviors | 2 for the class, distribution matters |
 | Forward domain wall | Generic no, TFIM yes | Yes for $n\le4$, no for $n\ge5$ | WS5b upper bound in §3 for $n\ge5$ |
-| Global Haar $U(2^n)$ | Almost surely no for fixed nonscalar $H$ | Almost surely no at $n\ge4$ | $1+(2\log_2 n+O(1))/m$ upper bound with probability $1-2^{-\Omega(n^2)}$ per Astra §2 |
+| Global Haar $U(2^n)$ | Almost surely no for fixed nonscalar $H$ | Almost surely no at $n\ge4$ | $1+(2\log_2 n+O(1))/m$ upper bound with probability $1-2^{-\Omega(n^2)}$ ([proof](../../docs/PROOFS.md#1-the-sharp-ceiling-for-random-slicings)) |
 
 For the global Haar locality entry, the coefficient of $Z^{\otimes n}$ is a real analytic function which is nonzero for a unitary aligning the top and bottom spectral halves of any nonscalar $H$ with the two sign eigenspaces. Its zero set is Haar null. For the exact full-record entry the qubit GHZ family, including variable weights, has real dimension at most $2n+2$ (axes plus phase and weight). In projective dimension $2^{n+1}-2$, twice that dimension is strictly smaller for $n\ge4$. Mapping one specified ray to another imposes $2^{n+1}-2$ real conditions on $U$. Taking the union via smooth parameterizations therefore gives a Haar-null image. This finite-size argument is distinct from the imported asymptotic score theorem. No approximation by global Haar is assumed for finite-depth circuits.
 
@@ -268,7 +268,7 @@ For the global Haar locality entry, the coefficient of $Z^{\otimes n}$ is a real
 
 ## 10 · Reproduction
 
-Run from this directory with assertions enabled. Tested with Python 3.14.3, NumPy 2.3.5 and SciPy 1.17.0. Each local script contains an explicit debug assertion. The runs write only the two CSVs and witness archive here. The final command reruns the pre-existing read-only audit enumeration.
+Run from this directory with assertions enabled. Tested with Python 3.14.3, NumPy 2.3.5 and SciPy 1.17.0. Each local script contains an explicit debug assertion. The runs write only the two CSVs and witness archive here. The final command reruns the four-qubit enumeration.
 
 ~~~sh
 python3 -B locality.py
@@ -276,11 +276,11 @@ python3 -B qrf.py
 python3 -B clifford.py
 python3 -B continuous.py
 python3 -B depth_checks.py
-python3 -B ../../astra_audit/replicate_n4_exhaustive_clifford.py
+python3 -B ../../replications/replicate_n4_exhaustive_clifford.py
 ~~~
 
 * [locality.py](locality.py) checks all graphs on 2–6 sites, direct signed matrix conjugations on all graphs through 4 and a subset at 5, dressed witnesses, coefficient bounds and 65 times per size at $n=4,\ldots,9$ against full reduced matrices.
 * [qrf.py](qrf.py) checks binary forward and inverse transformations through 16 sites, six shift and swap conventions with three distributions, $2\le d\le8,\ 3\le n\le8,\ d^n\le5000$.
-* [clifford.py](clifford.py) verifies symplectic action against matrices on generators, class sizes, all canonical patterns through 7, structured cases and [1,600 exact samples](clifford.csv). The separate audit rerun counted 6,092,800 weighted four-qubit decompositions, minimum six compatible unsigned GHZ stabilizer spaces, zero failures.
+* [clifford.py](clifford.py) verifies symplectic action against matrices on generators, class sizes, all canonical patterns through 7, structured cases and [1,600 exact samples](clifford.csv). The separate enumeration counted 6,092,800 weighted four-qubit decompositions, minimum six compatible unsigned GHZ stabilizer spaces, zero failures.
 * [continuous.py](continuous.py) generates [256 optimized samples](haar.csv) and [saved state and axis parameters](witnesses.npz). NumPy seeds are lists of the ensemble tag (80104 Haar, 80105 Clifford), $n,D$, and zero-based sample number. QR phase adjustment produces Haar pair gates. Optimizer trajectories may vary with numerical libraries.
 * [depth_checks.py](depth_checks.py) verifies magic-basis planes, Haar finite candidates, exceptional and minimal witnesses, and regenerates all Haar-gate circuits from their seeds to recheck the archived continuous values. It prints the comparison table from the two CSVs. Run this alone for a quick check of the saved results.
